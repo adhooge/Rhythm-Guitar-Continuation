@@ -1,0 +1,6806 @@
+{
+	"33": {
+		"age": "36",
+		"country": "France",
+		"gender": "MALE",
+		"mainGuitar": "Classical Guitar (Nylon strings)",
+		"readRhythm": "Easily",
+		"readStandardNotation": "Easily",
+		"readChords": "Easily",
+		"guitarLevel": 5,
+		"mainStyle": "Metal",
+		"playsElectricGuitar": "Yes",
+		"playsClassicalGuitar": "Yes",
+		"playsFolkGuitar": "Yes",
+		"yearsDailyPractice": "10 or more",
+		"dailyHoursPractice": "2",
+		"yearsMusicTheory": "7 or more",
+		"yearsInstrumentTraining": "10 or more",
+		"numberInstrumentsPlayed": "6 or more",
+		"sampleRatings": {
+			"sample1": {
+				"Reference": {
+					"Playability": "4 - Average",
+					"Consistency": "6 - Very High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"RB": {
+					"Playability": "5 - High",
+					"Consistency": "6 - Very High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"DL": {
+					"Playability": "3 - Low",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"textComment": ""
+			},
+			"sample2": {
+				"Reference": {
+					"Playability": "4 - Average",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"RB": {
+					"Playability": "4 - Average",
+					"Consistency": "6 - Very High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"DL": {
+					"Playability": "5 - High",
+					"Consistency": "6 - Very High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"textComment": ""
+			},
+			"sample3": {
+				"Reference": {
+					"Playability": "4 - Average",
+					"Consistency": "6 - Very High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"RB": {
+					"Playability": "4 - Average",
+					"Consistency": "2 - Very Low",
+					"Interest": "3 - Low",
+					"Usability": "4 - Average"
+				},
+				"DL": {
+					"Playability": "5 - High",
+					"Consistency": "3 - Low",
+					"Interest": "3 - Low",
+					"Usability": "4 - Average"
+				},
+				"textComment": ""
+			},
+			"sample4": {
+				"Reference": {
+					"Playability": "3 - Low",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "4 - Average"
+				},
+				"RB": {
+					"Playability": "4 - Average",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "4 - Average"
+				},
+				"DL": {
+					"Playability": "4 - Average",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "4 - Average"
+				},
+				"textComment": ""
+			},
+			"sample5": {
+				"Reference": {
+					"Playability": "4 - Average",
+					"Consistency": "3 - Low",
+					"Interest": "3 - Low",
+					"Usability": "4 - Average"
+				},
+				"RB": {
+					"Playability": "4 - Average",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"DL": {
+					"Playability": "4 - Average",
+					"Consistency": "3 - Low",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"textComment": ""
+			}
+		}
+	},
+	"36": {
+		"age": "25",
+		"country": "France",
+		"gender": "MALE",
+		"mainGuitar": "Folk Guitar (Metal strings)",
+		"readRhythm": "Easily",
+		"readStandardNotation": "Easily",
+		"readChords": "Easily",
+		"guitarLevel": 2,
+		"mainStyle": "Pop",
+		"playsElectricGuitar": "No",
+		"playsClassicalGuitar": "Yes",
+		"playsFolkGuitar": "Yes",
+		"yearsDailyPractice": "10 or more",
+		"dailyHoursPractice": "3-4",
+		"yearsMusicTheory": "4-6",
+		"yearsInstrumentTraining": "3-5",
+		"numberInstrumentsPlayed": "4",
+		"sampleRatings": {
+			"sample1": {
+				"Reference": {
+					"Playability": "5 - High",
+					"Consistency": "6 - Very High",
+					"Interest": "6 - Very High",
+					"Usability": "5 - High"
+				},
+				"RB": {
+					"Playability": "5 - High",
+					"Consistency": "4 - Average",
+					"Interest": "3 - Low",
+					"Usability": "4 - Average"
+				},
+				"DL": {
+					"Playability": "5 - High",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"textComment": ""
+			},
+			"sample2": {
+				"Reference": {
+					"Playability": "6 - Very High",
+					"Consistency": "6 - Very High",
+					"Interest": "6 - Very High",
+					"Usability": "5 - High"
+				},
+				"RB": {
+					"Playability": "6 - Very High",
+					"Consistency": "6 - Very High",
+					"Interest": "3 - Low",
+					"Usability": "5 - High"
+				},
+				"DL": {
+					"Playability": "6 - Very High",
+					"Consistency": "4 - Average",
+					"Interest": "3 - Low",
+					"Usability": "5 - High"
+				},
+				"textComment": ""
+			},
+			"sample3": {
+				"Reference": {
+					"Playability": "6 - Very High",
+					"Consistency": "2 - Very Low",
+					"Interest": "2 - Very Low",
+					"Usability": "5 - High"
+				},
+				"RB": {
+					"Playability": "6 - Very High",
+					"Consistency": "1 - Extremely Low",
+					"Interest": "1 - Extremely Low",
+					"Usability": "5 - High"
+				},
+				"DL": {
+					"Playability": "6 - Very High",
+					"Consistency": "2 - Very Low",
+					"Interest": "2 - Very Low",
+					"Usability": "5 - High"
+				},
+				"textComment": ""
+			},
+			"sample4": {
+				"Reference": {
+					"Playability": "4 - Average",
+					"Consistency": "6 - Very High",
+					"Interest": "5 - High",
+					"Usability": "4 - Average"
+				},
+				"RB": {
+					"Playability": "4 - Average",
+					"Consistency": "6 - Very High",
+					"Interest": "5 - High",
+					"Usability": "4 - Average"
+				},
+				"DL": {
+					"Playability": "3 - Low",
+					"Consistency": "6 - Very High",
+					"Interest": "5 - High",
+					"Usability": "3 - Low"
+				},
+				"textComment": ""
+			},
+			"sample5": {
+				"Reference": {
+					"Playability": "5 - High",
+					"Consistency": "5 - High",
+					"Interest": "3 - Low",
+					"Usability": "6 - Very High"
+				},
+				"RB": {
+					"Playability": "5 - High",
+					"Consistency": "5 - High",
+					"Interest": "3 - Low",
+					"Usability": "6 - Very High"
+				},
+				"DL": {
+					"Playability": "5 - High",
+					"Consistency": "5 - High",
+					"Interest": "3 - Low",
+					"Usability": "6 - Very High"
+				},
+				"textComment": ""
+			}
+		}
+	},
+	"42": {
+		"age": "70",
+		"country": "France",
+		"gender": "",
+		"mainGuitar": "Folk Guitar (Metal strings)",
+		"readRhythm": "Easily",
+		"readStandardNotation": "Easily",
+		"readChords": "Easily",
+		"guitarLevel": 5,
+		"mainStyle": "Other",
+		"playsElectricGuitar": "Yes",
+		"playsClassicalGuitar": "Yes",
+		"playsFolkGuitar": "Yes",
+		"yearsDailyPractice": "10 or more",
+		"dailyHoursPractice": "5 or more",
+		"yearsMusicTheory": "7 or more",
+		"yearsInstrumentTraining": "10 or more",
+		"numberInstrumentsPlayed": "5",
+		"sampleRatings": {
+			"sample1": {
+				"Reference": {
+					"Playability": "4 - Average",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"RB": {
+					"Playability": "4 - Average",
+					"Consistency": "3 - Low",
+					"Interest": "3 - Low",
+					"Usability": "4 - Average"
+				},
+				"DL": {
+					"Playability": "4 - Average",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"textComment": "Ça peut-être une introduction de morceau. C'est difficile de noter sans la mélodie "
+			},
+			"sample2": {
+				"Reference": {
+					"Playability": "4 - Average",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"RB": {
+					"Playability": "4 - Average",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"DL": {
+					"Playability": "4 - Average",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"textComment": "Il faudrait spécifier si c'est joué au mediator ou avec les doigts "
+			},
+			"sample3": {
+				"Reference": {
+					"Playability": "4 - Average",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"RB": {
+					"Playability": "4 - Average",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"DL": {
+					"Playability": "4 - Average",
+					"Consistency": "2 - Very Low",
+					"Interest": "2 - Very Low",
+					"Usability": "3 - Low"
+				},
+				"textComment": "L'accompagnement est au service de la mélodie vous auriez dû noter un thème "
+			},
+			"sample4": {
+				"Reference": {
+					"Playability": "3 - Low",
+					"Consistency": "3 - Low",
+					"Interest": "3 - Low",
+					"Usability": "3 - Low"
+				},
+				"RB": {
+					"Playability": "4 - Average",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"DL": {
+					"Playability": "3 - Low",
+					"Consistency": "3 - Low",
+					"Interest": "3 - Low",
+					"Usability": "3 - Low"
+				},
+				"textComment": "Ce n'est pas très intéressant et musical"
+			},
+			"sample5": {
+				"Reference": {
+					"Playability": "3 - Low",
+					"Consistency": "3 - Low",
+					"Interest": "3 - Low",
+					"Usability": "3 - Low"
+				},
+				"RB": {
+					"Playability": "3 - Low",
+					"Consistency": "3 - Low",
+					"Interest": "3 - Low",
+					"Usability": "3 - Low"
+				},
+				"DL": {
+					"Playability": "3 - Low",
+					"Consistency": "3 - Low",
+					"Interest": "3 - Low",
+					"Usability": "3 - Low"
+				},
+				"textComment": "Aucune originalité "
+			}
+		}
+	},
+	"43": {
+		"age": "34",
+		"country": "Portugal",
+		"gender": "MALE",
+		"mainGuitar": "Electric Guitar",
+		"readRhythm": "Easily",
+		"readStandardNotation": "Easily",
+		"readChords": "Easily",
+		"guitarLevel": 4,
+		"mainStyle": "Metal",
+		"playsElectricGuitar": "Yes",
+		"playsClassicalGuitar": "Yes",
+		"playsFolkGuitar": "No",
+		"yearsDailyPractice": "10 or more",
+		"dailyHoursPractice": "5 or more",
+		"yearsMusicTheory": "7 or more",
+		"yearsInstrumentTraining": "10 or more",
+		"numberInstrumentsPlayed": "2",
+		"sampleRatings": {
+			"sample1": {
+				"Reference": {
+					"Playability": "6 - Very High",
+					"Consistency": "6 - Very High",
+					"Interest": "7 - Extremely High",
+					"Usability": "6 - Very High"
+				},
+				"RB": {
+					"Playability": "6 - Very High",
+					"Consistency": "6 - Very High",
+					"Interest": "6 - Very High",
+					"Usability": "6 - Very High"
+				},
+				"DL": {
+					"Playability": "6 - Very High",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"textComment": ""
+			},
+			"sample2": {
+				"Reference": {
+					"Playability": "6 - Very High",
+					"Consistency": "6 - Very High",
+					"Interest": "7 - Extremely High",
+					"Usability": "6 - Very High"
+				},
+				"RB": {
+					"Playability": "6 - Very High",
+					"Consistency": "6 - Very High",
+					"Interest": "6 - Very High",
+					"Usability": "6 - Very High"
+				},
+				"DL": {
+					"Playability": "6 - Very High",
+					"Consistency": "6 - Very High",
+					"Interest": "6 - Very High",
+					"Usability": "6 - Very High"
+				},
+				"textComment": ""
+			},
+			"sample3": {
+				"Reference": {
+					"Playability": "6 - Very High",
+					"Consistency": "6 - Very High",
+					"Interest": "7 - Extremely High",
+					"Usability": "6 - Very High"
+				},
+				"RB": {
+					"Playability": "6 - Very High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "3 - Low",
+					"Usability": "6 - Very High"
+				},
+				"DL": {
+					"Playability": "6 - Very High",
+					"Consistency": "4 - Average",
+					"Interest": "3 - Low",
+					"Usability": "5 - High"
+				},
+				"textComment": "The adequacy of the chord progressions.\r\nIn the final examples, some of the dead notes seemed unhelpful to me."
+			},
+			"sample4": {
+				"Reference": {
+					"Playability": "6 - Very High",
+					"Consistency": "6 - Very High",
+					"Interest": "6 - Very High",
+					"Usability": "6 - Very High"
+				},
+				"RB": {
+					"Playability": "6 - Very High",
+					"Consistency": "6 - Very High",
+					"Interest": "6 - Very High",
+					"Usability": "6 - Very High"
+				},
+				"DL": {
+					"Playability": "5 - High",
+					"Consistency": "5 - High",
+					"Interest": "6 - Very High",
+					"Usability": "5 - High"
+				},
+				"textComment": ""
+			},
+			"sample5": {
+				"Reference": {
+					"Playability": "6 - Very High",
+					"Consistency": "6 - Very High",
+					"Interest": "6 - Very High",
+					"Usability": "6 - Very High"
+				},
+				"RB": {
+					"Playability": "6 - Very High",
+					"Consistency": "6 - Very High",
+					"Interest": "6 - Very High",
+					"Usability": "6 - Very High"
+				},
+				"DL": {
+					"Playability": "6 - Very High",
+					"Consistency": "6 - Very High",
+					"Interest": "5 - High",
+					"Usability": "6 - Very High"
+				},
+				"textComment": ""
+			}
+		}
+	},
+	"46": {
+		"age": "44",
+		"country": "France",
+		"gender": "MALE",
+		"mainGuitar": "Electric Guitar",
+		"readRhythm": "Not at all",
+		"readStandardNotation": "Not at all",
+		"readChords": "Somewhat easily",
+		"guitarLevel": 3,
+		"mainStyle": "Metal",
+		"playsElectricGuitar": "Yes",
+		"playsClassicalGuitar": "No",
+		"playsFolkGuitar": "Yes",
+		"yearsDailyPractice": "10 or more",
+		"dailyHoursPractice": "1.5",
+		"yearsMusicTheory": "1",
+		"yearsInstrumentTraining": "0",
+		"numberInstrumentsPlayed": "2",
+		"sampleRatings": {
+			"sample1": {
+				"Reference": {
+					"Playability": "4 - Average",
+					"Consistency": "3 - Low",
+					"Interest": "4 - Average",
+					"Usability": "3 - Low"
+				},
+				"RB": {
+					"Playability": "3 - Low",
+					"Consistency": "4 - Average",
+					"Interest": "5 - High",
+					"Usability": "4 - Average"
+				},
+				"DL": {
+					"Playability": "3 - Low",
+					"Consistency": "3 - Low",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"textComment": ""
+			},
+			"sample2": {
+				"Reference": {
+					"Playability": "5 - High",
+					"Consistency": "5 - High",
+					"Interest": "6 - Very High",
+					"Usability": "6 - Very High"
+				},
+				"RB": {
+					"Playability": "4 - Average",
+					"Consistency": "3 - Low",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"DL": {
+					"Playability": "5 - High",
+					"Consistency": "4 - Average",
+					"Interest": "5 - High",
+					"Usability": "6 - Very High"
+				},
+				"textComment": ""
+			},
+			"sample3": {
+				"Reference": {
+					"Playability": "4 - Average",
+					"Consistency": "3 - Low",
+					"Interest": "3 - Low",
+					"Usability": "3 - Low"
+				},
+				"RB": {
+					"Playability": "4 - Average",
+					"Consistency": "2 - Very Low",
+					"Interest": "3 - Low",
+					"Usability": "3 - Low"
+				},
+				"DL": {
+					"Playability": "4 - Average",
+					"Consistency": "3 - Low",
+					"Interest": "3 - Low",
+					"Usability": "3 - Low"
+				},
+				"textComment": ""
+			},
+			"sample4": {
+				"Reference": {
+					"Playability": "2 - Very Low",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "5 - High"
+				},
+				"RB": {
+					"Playability": "2 - Very Low",
+					"Consistency": "5 - High",
+					"Interest": "6 - Very High",
+					"Usability": "4 - Average"
+				},
+				"DL": {
+					"Playability": "2 - Very Low",
+					"Consistency": "4 - Average",
+					"Interest": "5 - High",
+					"Usability": "4 - Average"
+				},
+				"textComment": ""
+			},
+			"sample5": {
+				"Reference": {
+					"Playability": "4 - Average",
+					"Consistency": "5 - High",
+					"Interest": "6 - Very High",
+					"Usability": "6 - Very High"
+				},
+				"RB": {
+					"Playability": "4 - Average",
+					"Consistency": "5 - High",
+					"Interest": "6 - Very High",
+					"Usability": "6 - Very High"
+				},
+				"DL": {
+					"Playability": "4 - Average",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "6 - Very High"
+				},
+				"textComment": ""
+			}
+		}
+	},
+	"50": {
+		"age": "43",
+		"country": "United Kingdom of Great Britain and Northern Ireland",
+		"gender": "MALE",
+		"mainGuitar": "Folk Guitar (Metal strings)",
+		"readRhythm": "Easily",
+		"readStandardNotation": "Somewhat easily",
+		"readChords": "Easily",
+		"guitarLevel": 5,
+		"mainStyle": "Rock",
+		"playsElectricGuitar": "Yes",
+		"playsClassicalGuitar": "Yes",
+		"playsFolkGuitar": "Yes",
+		"yearsDailyPractice": "10 or more",
+		"dailyHoursPractice": "2",
+		"yearsMusicTheory": "1",
+		"yearsInstrumentTraining": "1",
+		"numberInstrumentsPlayed": "2",
+		"sampleRatings": {
+			"sample1": {
+				"Reference": {
+					"Playability": "5 - High",
+					"Consistency": "5 - High",
+					"Interest": "4 - Average",
+					"Usability": "5 - High"
+				},
+				"RB": {
+					"Playability": "5 - High",
+					"Consistency": "5 - High",
+					"Interest": "4 - Average",
+					"Usability": "5 - High"
+				},
+				"DL": {
+					"Playability": "2 - Very Low",
+					"Consistency": "1 - Extremely Low",
+					"Interest": "2 - Very Low",
+					"Usability": "1 - Extremely Low"
+				},
+				"textComment": ""
+			},
+			"sample2": {
+				"Reference": {
+					"Playability": "5 - High",
+					"Consistency": "5 - High",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"RB": {
+					"Playability": "4 - Average",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "3 - Low"
+				},
+				"DL": {
+					"Playability": "5 - High",
+					"Consistency": "3 - Low",
+					"Interest": "4 - Average",
+					"Usability": "5 - High"
+				},
+				"textComment": ""
+			},
+			"sample3": {
+				"Reference": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "3 - Low",
+					"Usability": "7 - Extremely High"
+				},
+				"RB": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "3 - Low",
+					"Usability": "3 - Low"
+				},
+				"DL": {
+					"Playability": "6 - Very High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "5 - High",
+					"Usability": "4 - Average"
+				},
+				"textComment": ""
+			},
+			"sample4": {
+				"Reference": {
+					"Playability": "5 - High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "3 - Low",
+					"Usability": "4 - Average"
+				},
+				"RB": {
+					"Playability": "5 - High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "3 - Low",
+					"Usability": "4 - Average"
+				},
+				"DL": {
+					"Playability": "4 - Average",
+					"Consistency": "1 - Extremely Low",
+					"Interest": "3 - Low",
+					"Usability": "1 - Extremely Low"
+				},
+				"textComment": "I thought the first tab was generally reasonable e.g., showing the dead note on the first string makes sense in this context. However, I gave an average  'usability without edits' rating as the chord labelled 'D added F#' chord fingering seems awkward and redundant (i.e, the F# on the sixth string) in this context "
+			},
+			"sample5": {
+				"Reference": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "4 - Average",
+					"Usability": "7 - Extremely High"
+				},
+				"RB": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "4 - Average",
+					"Usability": "7 - Extremely High"
+				},
+				"DL": {
+					"Playability": "3 - Low",
+					"Consistency": "3 - Low",
+					"Interest": "4 - Average",
+					"Usability": "3 - Low"
+				},
+				"textComment": "I gave a low rating on the second example because the dead note symbol on the A string hindered playability "
+			}
+		}
+	},
+	"53": {
+		"age": "48",
+		"country": "France",
+		"gender": "MALE",
+		"mainGuitar": "Folk Guitar (Metal strings)",
+		"readRhythm": "Somewhat easily",
+		"readStandardNotation": "Not easily",
+		"readChords": "Easily",
+		"guitarLevel": 2,
+		"mainStyle": "Pop",
+		"playsElectricGuitar": "No",
+		"playsClassicalGuitar": "Yes",
+		"playsFolkGuitar": "Yes",
+		"yearsDailyPractice": "10 or more",
+		"dailyHoursPractice": "0.5",
+		"yearsMusicTheory": "0",
+		"yearsInstrumentTraining": "0",
+		"numberInstrumentsPlayed": "1",
+		"sampleRatings": {
+			"sample1": {
+				"Reference": {
+					"Playability": "5 - High",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"RB": {
+					"Playability": "6 - Very High",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"DL": {
+					"Playability": "4 - Average",
+					"Consistency": "5 - High",
+					"Interest": "4 - Average",
+					"Usability": "3 - Low"
+				},
+				"textComment": ""
+			},
+			"sample2": {
+				"Reference": {
+					"Playability": "5 - High",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "6 - Very High"
+				},
+				"RB": {
+					"Playability": "5 - High",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"DL": {
+					"Playability": "4 - Average",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "3 - Low"
+				},
+				"textComment": ""
+			},
+			"sample3": {
+				"Reference": {
+					"Playability": "5 - High",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"RB": {
+					"Playability": "6 - Very High",
+					"Consistency": "5 - High",
+					"Interest": "2 - Very Low",
+					"Usability": "4 - Average"
+				},
+				"DL": {
+					"Playability": "4 - Average",
+					"Consistency": "5 - High",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"textComment": ""
+			},
+			"sample4": {
+				"Reference": {
+					"Playability": "6 - Very High",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"RB": {
+					"Playability": "6 - Very High",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"DL": {
+					"Playability": "6 - Very High",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"textComment": ""
+			},
+			"sample5": {
+				"Reference": {
+					"Playability": "6 - Very High",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"RB": {
+					"Playability": "5 - High",
+					"Consistency": "4 - Average",
+					"Interest": "5 - High",
+					"Usability": "4 - Average"
+				},
+				"DL": {
+					"Playability": "5 - High",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"textComment": ""
+			}
+		}
+	},
+	"54": {
+		"age": "29",
+		"country": "France",
+		"gender": "MALE",
+		"mainGuitar": "Electric Guitar",
+		"readRhythm": "Easily",
+		"readStandardNotation": "Somewhat easily",
+		"readChords": "Somewhat easily",
+		"guitarLevel": 3,
+		"mainStyle": "Metal",
+		"playsElectricGuitar": "Yes",
+		"playsClassicalGuitar": "Yes",
+		"playsFolkGuitar": "Yes",
+		"yearsDailyPractice": "10 or more",
+		"dailyHoursPractice": "1",
+		"yearsMusicTheory": "7 or more",
+		"yearsInstrumentTraining": "10 or more",
+		"numberInstrumentsPlayed": "4",
+		"sampleRatings": {
+			"sample1": {
+				"Reference": {
+					"Playability": "4 - Average",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "4 - Average"
+				},
+				"RB": {
+					"Playability": "5 - High",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"DL": {
+					"Playability": "5 - High",
+					"Consistency": "5 - High",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"textComment": ""
+			},
+			"sample2": {
+				"Reference": {
+					"Playability": "5 - High",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"RB": {
+					"Playability": "5 - High",
+					"Consistency": "5 - High",
+					"Interest": "6 - Very High",
+					"Usability": "5 - High"
+				},
+				"DL": {
+					"Playability": "5 - High",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"textComment": ""
+			},
+			"sample3": {
+				"Reference": {
+					"Playability": "6 - Very High",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "4 - Average"
+				},
+				"RB": {
+					"Playability": "6 - Very High",
+					"Consistency": "4 - Average",
+					"Interest": "3 - Low",
+					"Usability": "2 - Very Low"
+				},
+				"DL": {
+					"Playability": "5 - High",
+					"Consistency": "5 - High",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"textComment": ""
+			},
+			"sample4": {
+				"Reference": {
+					"Playability": "6 - Very High",
+					"Consistency": "6 - Very High",
+					"Interest": "3 - Low",
+					"Usability": "4 - Average"
+				},
+				"RB": {
+					"Playability": "6 - Very High",
+					"Consistency": "6 - Very High",
+					"Interest": "3 - Low",
+					"Usability": "4 - Average"
+				},
+				"DL": {
+					"Playability": "6 - Very High",
+					"Consistency": "6 - Very High",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"textComment": ""
+			},
+			"sample5": {
+				"Reference": {
+					"Playability": "6 - Very High",
+					"Consistency": "6 - Very High",
+					"Interest": "3 - Low",
+					"Usability": "4 - Average"
+				},
+				"RB": {
+					"Playability": "6 - Very High",
+					"Consistency": "6 - Very High",
+					"Interest": "3 - Low",
+					"Usability": "4 - Average"
+				},
+				"DL": {
+					"Playability": "6 - Very High",
+					"Consistency": "6 - Very High",
+					"Interest": "3 - Low",
+					"Usability": "4 - Average"
+				},
+				"textComment": ""
+			}
+		}
+	},
+	"56": {
+		"age": "29",
+		"country": "France",
+		"gender": "MALE",
+		"mainGuitar": "Folk Guitar (Metal strings)",
+		"readRhythm": "Not easily",
+		"readStandardNotation": "Not easily",
+		"readChords": "Easily",
+		"guitarLevel": 3,
+		"mainStyle": "Ska, Reggae",
+		"playsElectricGuitar": "Yes",
+		"playsClassicalGuitar": "Yes",
+		"playsFolkGuitar": "Yes",
+		"yearsDailyPractice": "4-5",
+		"dailyHoursPractice": "1.5",
+		"yearsMusicTheory": "0",
+		"yearsInstrumentTraining": "0",
+		"numberInstrumentsPlayed": "2",
+		"sampleRatings": {
+			"sample1": {
+				"Reference": {
+					"Playability": "5 - High",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"RB": {
+					"Playability": "5 - High",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "4 - Average"
+				},
+				"DL": {
+					"Playability": "5 - High",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "3 - Low"
+				},
+				"textComment": ""
+			},
+			"sample2": {
+				"Reference": {
+					"Playability": "6 - Very High",
+					"Consistency": "6 - Very High",
+					"Interest": "5 - High",
+					"Usability": "4 - Average"
+				},
+				"RB": {
+					"Playability": "6 - Very High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "4 - Average",
+					"Usability": "5 - High"
+				},
+				"DL": {
+					"Playability": "5 - High",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "4 - Average"
+				},
+				"textComment": ""
+			},
+			"sample3": {
+				"Reference": {
+					"Playability": "6 - Very High",
+					"Consistency": "3 - Low",
+					"Interest": "3 - Low",
+					"Usability": "2 - Very Low"
+				},
+				"RB": {
+					"Playability": "6 - Very High",
+					"Consistency": "3 - Low",
+					"Interest": "3 - Low",
+					"Usability": "1 - Extremely Low"
+				},
+				"DL": {
+					"Playability": "6 - Very High",
+					"Consistency": "4 - Average",
+					"Interest": "3 - Low",
+					"Usability": "2 - Very Low"
+				},
+				"textComment": "I can't find any difference between 4-2 and 4-3, besides the G7 chord diagram"
+			},
+			"sample4": {
+				"Reference": {
+					"Playability": "6 - Very High",
+					"Consistency": "5 - High",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"RB": {
+					"Playability": "6 - Very High",
+					"Consistency": "5 - High",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"DL": {
+					"Playability": "6 - Very High",
+					"Consistency": "5 - High",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"textComment": ""
+			},
+			"sample5": {
+				"Reference": {
+					"Playability": "6 - Very High",
+					"Consistency": "6 - Very High",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"RB": {
+					"Playability": "6 - Very High",
+					"Consistency": "6 - Very High",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"DL": {
+					"Playability": "6 - Very High",
+					"Consistency": "6 - Very High",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"textComment": ""
+			}
+		}
+	},
+	"62": {
+		"age": "36",
+		"country": "France",
+		"gender": "",
+		"mainGuitar": "Electric Guitar",
+		"readRhythm": "Easily",
+		"readStandardNotation": "Easily",
+		"readChords": "Easily",
+		"guitarLevel": 4,
+		"mainStyle": "Jazz",
+		"playsElectricGuitar": "Yes",
+		"playsClassicalGuitar": "Yes",
+		"playsFolkGuitar": "Yes",
+		"yearsDailyPractice": "4-5",
+		"dailyHoursPractice": "1.5",
+		"yearsMusicTheory": "2",
+		"yearsInstrumentTraining": "3-5",
+		"numberInstrumentsPlayed": "3",
+		"sampleRatings": {
+			"sample1": {
+				"Reference": {
+					"Playability": "6 - Very High",
+					"Consistency": "6 - Very High",
+					"Interest": "6 - Very High",
+					"Usability": "6 - Very High"
+				},
+				"RB": {
+					"Playability": "5 - High",
+					"Consistency": "6 - Very High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"DL": {
+					"Playability": "4 - Average",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"textComment": ""
+			},
+			"sample2": {
+				"Reference": {
+					"Playability": "5 - High",
+					"Consistency": "6 - Very High",
+					"Interest": "6 - Very High",
+					"Usability": "6 - Very High"
+				},
+				"RB": {
+					"Playability": "4 - Average",
+					"Consistency": "6 - Very High",
+					"Interest": "6 - Very High",
+					"Usability": "6 - Very High"
+				},
+				"DL": {
+					"Playability": "5 - High",
+					"Consistency": "6 - Very High",
+					"Interest": "6 - Very High",
+					"Usability": "5 - High"
+				},
+				"textComment": ""
+			},
+			"sample3": {
+				"Reference": {
+					"Playability": "6 - Very High",
+					"Consistency": "6 - Very High",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"RB": {
+					"Playability": "5 - High",
+					"Consistency": "4 - Average",
+					"Interest": "5 - High",
+					"Usability": "4 - Average"
+				},
+				"DL": {
+					"Playability": "5 - High",
+					"Consistency": "6 - Very High",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"textComment": ""
+			},
+			"sample4": {
+				"Reference": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "6 - Very High",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"RB": {
+					"Playability": "6 - Very High",
+					"Consistency": "6 - Very High",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"DL": {
+					"Playability": "6 - Very High",
+					"Consistency": "6 - Very High",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"textComment": "- Cohérence dans l'utilisation des degrés de la tonalité (la nature des accords et leurs ordres/progression)\r\n- Comparaison avec des patterns \"standard\" pour évaluer l'utilisabilité dans une composition\r\n"
+			},
+			"sample5": {
+				"Reference": {
+					"Playability": "6 - Very High",
+					"Consistency": "6 - Very High",
+					"Interest": "5 - High",
+					"Usability": "6 - Very High"
+				},
+				"RB": {
+					"Playability": "6 - Very High",
+					"Consistency": "6 - Very High",
+					"Interest": "5 - High",
+					"Usability": "6 - Very High"
+				},
+				"DL": {
+					"Playability": "6 - Very High",
+					"Consistency": "6 - Very High",
+					"Interest": "5 - High",
+					"Usability": "6 - Very High"
+				},
+				"textComment": ""
+			}
+		}
+	},
+	"69": {
+		"age": "77",
+		"country": "Australia",
+		"gender": "",
+		"mainGuitar": "Classical Guitar (Nylon strings)",
+		"readRhythm": "Easily",
+		"readStandardNotation": "Easily",
+		"readChords": "Easily",
+		"guitarLevel": 4,
+		"mainStyle": "Classical Music",
+		"playsElectricGuitar": "Yes",
+		"playsClassicalGuitar": "Yes",
+		"playsFolkGuitar": "Yes",
+		"yearsDailyPractice": "10 or more",
+		"dailyHoursPractice": "3-4",
+		"yearsMusicTheory": "4-6",
+		"yearsInstrumentTraining": "3-5",
+		"numberInstrumentsPlayed": "2",
+		"sampleRatings": {
+			"sample1": {
+				"Reference": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "6 - Very High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"RB": {
+					"Playability": "5 - High",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "5 - High"
+				},
+				"DL": {
+					"Playability": "4 - Average",
+					"Consistency": "3 - Low",
+					"Interest": "4 - Average",
+					"Usability": "2 - Very Low"
+				},
+				"textComment": ""
+			},
+			"sample2": {
+				"Reference": {
+					"Playability": "2 - Very Low",
+					"Consistency": "4 - Average",
+					"Interest": "2 - Very Low",
+					"Usability": "3 - Low"
+				},
+				"RB": {
+					"Playability": "3 - Low",
+					"Consistency": "3 - Low",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"DL": {
+					"Playability": "2 - Very Low",
+					"Consistency": "1 - Extremely Low",
+					"Interest": "3 - Low",
+					"Usability": "4 - Average"
+				},
+				"textComment": "2- 1: Les harmoniques a cette vittesse ne sont pas pas réalisable.\r\n2 - 2: Le changement G à G/F# pas facile à cette vitesse - ca demande un déplacement de deux doigts sur les cordes 6 et 5"
+			},
+			"sample3": {
+				"Reference": {
+					"Playability": "4 - Average",
+					"Consistency": "3 - Low",
+					"Interest": "3 - Low",
+					"Usability": "3 - Low"
+				},
+				"RB": {
+					"Playability": "5 - High",
+					"Consistency": "4 - Average",
+					"Interest": "3 - Low",
+					"Usability": "3 - Low"
+				},
+				"DL": {
+					"Playability": "5 - High",
+					"Consistency": "3 - Low",
+					"Interest": "3 - Low",
+					"Usability": "3 - Low"
+				},
+				"textComment": "5 - 2: Les derniers accords -  changement Dm7 a G7 n;est pas en notation tablature normaliée, et aussi difficilement réalisable"
+			},
+			"sample4": {
+				"Reference": {
+					"Playability": "3 - Low",
+					"Consistency": "4 - Average",
+					"Interest": "3 - Low",
+					"Usability": "3 - Low"
+				},
+				"RB": {
+					"Playability": "4 - Average",
+					"Consistency": "4 - Average",
+					"Interest": "3 - Low",
+					"Usability": "3 - Low"
+				},
+				"DL": {
+					"Playability": "5 - High",
+					"Consistency": "5 - High",
+					"Interest": "4 - Average",
+					"Usability": "3 - Low"
+				},
+				"textComment": ""
+			},
+			"sample5": {
+				"Reference": {
+					"Playability": "6 - Very High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "4 - Average",
+					"Usability": "6 - Very High"
+				},
+				"RB": {
+					"Playability": "2 - Very Low",
+					"Consistency": "4 - Average",
+					"Interest": "3 - Low",
+					"Usability": "3 - Low"
+				},
+				"DL": {
+					"Playability": "4 - Average",
+					"Consistency": "3 - Low",
+					"Interest": "4 - Average",
+					"Usability": "2 - Very Low"
+				},
+				"textComment": "La tablature 1 - 1: s'apprête plus aux guitaristes classiques, c-à-d : avec barré, et avec la main droite, la possibilité de ne pas jouer les cordes en x. Le petit barré pour jouer les accords Re (D) ne sont pas nécessaires, et augmentent le degré de difficulté – plus facile avec 2 doigts.\r\n1 - 2: pas facile à jouer sans barré, et pas utile comme arrangement.\r\n1 - 3: un peu plus facile que 1 - 2, si le guitariste présume que les cordes sans indication de position tablature ne sont pas jouées. Cette notation n'est pas mormalisée."
+			}
+		}
+	},
+	"71": {
+		"age": "73",
+		"country": "France",
+		"gender": "",
+		"mainGuitar": "Folk Guitar (Metal strings)",
+		"readRhythm": "Not at all",
+		"readStandardNotation": "Not at all",
+		"readChords": "Not at all",
+		"guitarLevel": 4,
+		"mainStyle": "Blues, Soul",
+		"playsElectricGuitar": "Yes",
+		"playsClassicalGuitar": "No",
+		"playsFolkGuitar": "Yes",
+		"yearsDailyPractice": "6-9",
+		"dailyHoursPractice": "1",
+		"yearsMusicTheory": "0.5",
+		"yearsInstrumentTraining": "10 or more",
+		"numberInstrumentsPlayed": "2",
+		"sampleRatings": {
+			"sample1": {
+				"Reference": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "3 - Low",
+					"Interest": "2 - Very Low",
+					"Usability": "1 - Extremely Low"
+				},
+				"RB": {
+					"Playability": "5 - High",
+					"Consistency": "2 - Very Low",
+					"Interest": "1 - Extremely Low",
+					"Usability": "1 - Extremely Low"
+				},
+				"DL": {
+					"Playability": "6 - Very High",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "2 - Very Low"
+				},
+				"textComment": "La progression harmonique avec les couleurs, la mélodie et la rythmique"
+			},
+			"sample2": {
+				"Reference": {
+					"Playability": "4 - Average",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "3 - Low"
+				},
+				"RB": {
+					"Playability": "4 - Average",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "3 - Low"
+				},
+				"DL": {
+					"Playability": "4 - Average",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "3 - Low"
+				},
+				"textComment": "idem et en plus rythmique trop repetitive (sauf mesure 2)"
+			},
+			"sample3": {
+				"Reference": {
+					"Playability": "4 - Average",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "3 - Low"
+				},
+				"RB": {
+					"Playability": "5 - High",
+					"Consistency": "2 - Very Low",
+					"Interest": "2 - Very Low",
+					"Usability": "1 - Extremely Low"
+				},
+				"DL": {
+					"Playability": "4 - Average",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "2 - Very Low"
+				},
+				"textComment": "pareil que précédente\r\n"
+			},
+			"sample4": {
+				"Reference": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "1 - Extremely Low"
+				},
+				"RB": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "1 - Extremely Low"
+				},
+				"DL": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "1 - Extremely Low"
+				},
+				"textComment": "toujours les memes critères avec un petit bémol : la dernière mesure ne revient pas sur degré I"
+			},
+			"sample5": {
+				"Reference": {
+					"Playability": "5 - High",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "2 - Very Low"
+				},
+				"RB": {
+					"Playability": "6 - Very High",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "1 - Extremely Low"
+				},
+				"DL": {
+					"Playability": "6 - Very High",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "2 - Very Low"
+				},
+				"textComment": "réponse idem à la précédente; son dégueulasse et mélodie barbante sans interet"
+			}
+		}
+	},
+	"73": {
+		"age": "70",
+		"country": "France",
+		"gender": "MALE",
+		"mainGuitar": "Folk Guitar (Metal strings)",
+		"readRhythm": "Somewhat easily",
+		"readStandardNotation": "Easily",
+		"readChords": "Easily",
+		"guitarLevel": 4,
+		"mainStyle": "Folk, Country",
+		"playsElectricGuitar": "No",
+		"playsClassicalGuitar": "No",
+		"playsFolkGuitar": "Yes",
+		"yearsDailyPractice": "6-9",
+		"dailyHoursPractice": "1.5",
+		"yearsMusicTheory": "2",
+		"yearsInstrumentTraining": "2",
+		"numberInstrumentsPlayed": "2",
+		"sampleRatings": {
+			"sample1": {
+				"Reference": {
+					"Playability": "5 - High",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"RB": {
+					"Playability": "4 - Average",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"DL": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"textComment": "La suite des notes et l'écoute et le rendu musical"
+			},
+			"sample2": {
+				"Reference": {
+					"Playability": "5 - High",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"RB": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "6 - Very High",
+					"Interest": "6 - Very High",
+					"Usability": "6 - Very High"
+				},
+				"DL": {
+					"Playability": "6 - Very High",
+					"Consistency": "6 - Very High",
+					"Interest": "6 - Very High",
+					"Usability": "6 - Very High"
+				},
+				"textComment": "La régularité dans la progression de la partition."
+			},
+			"sample3": {
+				"Reference": {
+					"Playability": "6 - Very High",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "5 - High"
+				},
+				"RB": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"DL": {
+					"Playability": "6 - Very High",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "5 - High"
+				},
+				"textComment": "L'harmonie et la logique de la partition."
+			},
+			"sample4": {
+				"Reference": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "5 - High"
+				},
+				"RB": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "6 - Very High",
+					"Interest": "6 - Very High",
+					"Usability": "6 - Very High"
+				},
+				"DL": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "6 - Very High",
+					"Interest": "6 - Very High",
+					"Usability": "6 - Very High"
+				},
+				"textComment": ""
+			},
+			"sample5": {
+				"Reference": {
+					"Playability": "5 - High",
+					"Consistency": "5 - High",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"RB": {
+					"Playability": "5 - High",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"DL": {
+					"Playability": "6 - Very High",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"textComment": "Le rythme et l'harmonie des notes."
+			}
+		}
+	},
+	"75": {
+		"age": "47",
+		"country": "France",
+		"gender": "MALE",
+		"mainGuitar": "Electric Guitar",
+		"readRhythm": "Easily",
+		"readStandardNotation": "Easily",
+		"readChords": "Easily",
+		"guitarLevel": 5,
+		"mainStyle": "Other",
+		"playsElectricGuitar": "Yes",
+		"playsClassicalGuitar": "Yes",
+		"playsFolkGuitar": "Yes",
+		"yearsDailyPractice": "10 or more",
+		"dailyHoursPractice": "5 or more",
+		"yearsMusicTheory": "7 or more",
+		"yearsInstrumentTraining": "10 or more",
+		"numberInstrumentsPlayed": "5",
+		"sampleRatings": {
+			"sample1": {
+				"Reference": {
+					"Playability": "1 - Extremely Low",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "6 - Very High"
+				},
+				"RB": {
+					"Playability": "1 - Extremely Low",
+					"Consistency": "4 - Average",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"DL": {
+					"Playability": "1 - Extremely Low",
+					"Consistency": "6 - Very High",
+					"Interest": "6 - Very High",
+					"Usability": "5 - High"
+				},
+				"textComment": "placement rythmique intéressant mais pas forcément bien écrit au niveau de la partition. les suites mélodiques proposées entre les accords guident mieux l oreille dans certains cas que d autres et l arrivée sur tel voicing est plausible."
+			},
+			"sample2": {
+				"Reference": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "7 - Extremely High",
+					"Usability": "7 - Extremely High"
+				},
+				"RB": {
+					"Playability": "3 - Low",
+					"Consistency": "2 - Very Low",
+					"Interest": "2 - Very Low",
+					"Usability": "2 - Very Low"
+				},
+				"DL": {
+					"Playability": "3 - Low",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "1 - Extremely Low"
+				},
+				"textComment": "problème sue la dernière vidéo\r\nrythmique injouable\r\nsuccession d accord bizzare comme precedemment"
+			},
+			"sample3": {
+				"Reference": {
+					"Playability": "5 - High",
+					"Consistency": "6 - Very High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"RB": {
+					"Playability": "4 - Average",
+					"Consistency": "6 - Very High",
+					"Interest": "3 - Low",
+					"Usability": "1 - Extremely Low"
+				},
+				"DL": {
+					"Playability": "4 - Average",
+					"Consistency": "3 - Low",
+					"Interest": "4 - Average",
+					"Usability": "1 - Extremely Low"
+				},
+				"textComment": "la suite d accord proposée et les voicing proposés sont parfois incohérents le fa maj 7 par exemple ou le do majeur... \r\nl intérêt de la suite d accord est moyen car il n est relié à aucun exemple musical fort et n à pas de mélodie\r\nLe rythme est faible donc pas de possibilité de réutilisation à l identique ou même partielle"
+			},
+			"sample4": {
+				"Reference": {
+					"Playability": "4 - Average",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"RB": {
+					"Playability": "4 - Average",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"DL": {
+					"Playability": "4 - Average",
+					"Consistency": "5 - High",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"textComment": "la relation mélodie rythmique et harmonique du motif de base vs la cohérence de ce qui était proposé ensuite. l aspect réaliste est ce que ça sonnerait vraiment dans un morceau utilisable sur le marché. Est ce qu il y a une marge créative suffisante pour s en servir"
+			},
+			"sample5": {
+				"Reference": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "1 - Extremely Low"
+				},
+				"RB": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "1 - Extremely Low"
+				},
+				"DL": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "1 - Extremely Low"
+				},
+				"textComment": "j ai eu 3 fois la même partition d ou 3 fois la même note. \r\nl enchaînement harmonique est faible des le départ arrivée sur le F#Majeur est placée bizarrement. l enchaînement de ce cycle est trop hasardeux il ne tient pas compte de la répétitive de la musique et de la place des accords dans le cycle de tension détente ce qui conduit à une suite d accords inexploitable car elles n ont pas de sens..."
+			}
+		}
+	},
+	"76": {
+		"age": "67",
+		"country": "France",
+		"gender": "MALE",
+		"mainGuitar": "Folk Guitar (Metal strings)",
+		"readRhythm": "Easily",
+		"readStandardNotation": "Easily",
+		"readChords": "Easily",
+		"guitarLevel": 4,
+		"mainStyle": "Pop",
+		"playsElectricGuitar": "Yes",
+		"playsClassicalGuitar": "Yes",
+		"playsFolkGuitar": "Yes",
+		"yearsDailyPractice": "10 or more",
+		"dailyHoursPractice": "5 or more",
+		"yearsMusicTheory": "2",
+		"yearsInstrumentTraining": "0.5",
+		"numberInstrumentsPlayed": "2",
+		"sampleRatings": {
+			"sample1": {
+				"Reference": {
+					"Playability": "5 - High",
+					"Consistency": "5 - High",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"RB": {
+					"Playability": "6 - Very High",
+					"Consistency": "6 - Very High",
+					"Interest": "6 - Very High",
+					"Usability": "5 - High"
+				},
+				"DL": {
+					"Playability": "6 - Very High",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"textComment": ""
+			},
+			"sample2": {
+				"Reference": {
+					"Playability": "5 - High",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "4 - Average"
+				},
+				"RB": {
+					"Playability": "5 - High",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "3 - Low"
+				},
+				"DL": {
+					"Playability": "4 - Average",
+					"Consistency": "4 - Average",
+					"Interest": "3 - Low",
+					"Usability": "3 - Low"
+				},
+				"textComment": ""
+			},
+			"sample3": {
+				"Reference": {
+					"Playability": "6 - Very High",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"RB": {
+					"Playability": "6 - Very High",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "3 - Low"
+				},
+				"DL": {
+					"Playability": "5 - High",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"textComment": "Les notes étouffées"
+			},
+			"sample4": {
+				"Reference": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "6 - Very High",
+					"Usability": "5 - High"
+				},
+				"RB": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"DL": {
+					"Playability": "4 - Average",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "4 - Average"
+				},
+				"textComment": ""
+			},
+			"sample5": {
+				"Reference": {
+					"Playability": "5 - High",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"RB": {
+					"Playability": "5 - High",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"DL": {
+					"Playability": "5 - High",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"textComment": ""
+			}
+		}
+	},
+	"77": {
+		"age": "66",
+		"country": "France",
+		"gender": "",
+		"mainGuitar": "Electric Guitar",
+		"readRhythm": "Somewhat easily",
+		"readStandardNotation": "Somewhat easily",
+		"readChords": "Easily",
+		"guitarLevel": 4,
+		"mainStyle": "Pop",
+		"playsElectricGuitar": "Yes",
+		"playsClassicalGuitar": "No",
+		"playsFolkGuitar": "Yes",
+		"yearsDailyPractice": "10 or more",
+		"dailyHoursPractice": "3-4",
+		"yearsMusicTheory": "4-6",
+		"yearsInstrumentTraining": "3-5",
+		"numberInstrumentsPlayed": "2",
+		"sampleRatings": {
+			"sample1": {
+				"Reference": {
+					"Playability": "4 - Average",
+					"Consistency": "5 - High",
+					"Interest": "4 - Average",
+					"Usability": "5 - High"
+				},
+				"RB": {
+					"Playability": "5 - High",
+					"Consistency": "2 - Very Low",
+					"Interest": "2 - Very Low",
+					"Usability": "3 - Low"
+				},
+				"DL": {
+					"Playability": "4 - Average",
+					"Consistency": "4 - Average",
+					"Interest": "5 - High",
+					"Usability": "4 - Average"
+				},
+				"textComment": ""
+			},
+			"sample2": {
+				"Reference": {
+					"Playability": "6 - Very High",
+					"Consistency": "3 - Low",
+					"Interest": "3 - Low",
+					"Usability": "3 - Low"
+				},
+				"RB": {
+					"Playability": "5 - High",
+					"Consistency": "5 - High",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"DL": {
+					"Playability": "5 - High",
+					"Consistency": "4 - Average",
+					"Interest": "5 - High",
+					"Usability": "4 - Average"
+				},
+				"textComment": "La rythmique  qui se complique"
+			},
+			"sample3": {
+				"Reference": {
+					"Playability": "5 - High",
+					"Consistency": "1 - Extremely Low",
+					"Interest": "1 - Extremely Low",
+					"Usability": "1 - Extremely Low"
+				},
+				"RB": {
+					"Playability": "5 - High",
+					"Consistency": "4 - Average",
+					"Interest": "1 - Extremely Low",
+					"Usability": "1 - Extremely Low"
+				},
+				"DL": {
+					"Playability": "2 - Very Low",
+					"Consistency": "3 - Low",
+					"Interest": "3 - Low",
+					"Usability": "1 - Extremely Low"
+				},
+				"textComment": "Les accords à 5 notes ne sont pas faciles à faire\r\nFaudrait simplifier vers plus de cohérence aussi bien sur les positions que la suite d'accords (il y a une modulation en 2ème mesure pas terrible)"
+			},
+			"sample4": {
+				"Reference": {
+					"Playability": "2 - Very Low",
+					"Consistency": "2 - Very Low",
+					"Interest": "2 - Very Low",
+					"Usability": "3 - Low"
+				},
+				"RB": {
+					"Playability": "3 - Low",
+					"Consistency": "3 - Low",
+					"Interest": "3 - Low",
+					"Usability": "3 - Low"
+				},
+				"DL": {
+					"Playability": "2 - Very Low",
+					"Consistency": "2 - Very Low",
+					"Interest": "1 - Extremely Low",
+					"Usability": "2 - Very Low"
+				},
+				"textComment": "Pas beau "
+			},
+			"sample5": {
+				"Reference": {
+					"Playability": "5 - High",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"RB": {
+					"Playability": "6 - Very High",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"DL": {
+					"Playability": "5 - High",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"textComment": "A priori pas de difficulté particulière, en barré ou pas c'est très faisable.  La suite d'accord bien que assez banale ne me choque pas"
+			}
+		}
+	},
+	"80": {
+		"age": "59",
+		"country": "Argentina",
+		"gender": "MALE",
+		"mainGuitar": "Classical Guitar (Nylon strings)",
+		"readRhythm": "Somewhat easily",
+		"readStandardNotation": "Easily",
+		"readChords": "Easily",
+		"guitarLevel": 4,
+		"mainStyle": "Jazz",
+		"playsElectricGuitar": "No",
+		"playsClassicalGuitar": "Yes",
+		"playsFolkGuitar": "No",
+		"yearsDailyPractice": "10 or more",
+		"dailyHoursPractice": "2",
+		"yearsMusicTheory": "3",
+		"yearsInstrumentTraining": "2",
+		"numberInstrumentsPlayed": "1",
+		"sampleRatings": {
+			"sample1": {
+				"Reference": {
+					"Playability": "5 - High",
+					"Consistency": "5 - High",
+					"Interest": "6 - Very High",
+					"Usability": "5 - High"
+				},
+				"RB": {
+					"Playability": "6 - Very High",
+					"Consistency": "6 - Very High",
+					"Interest": "4 - Average",
+					"Usability": "5 - High"
+				},
+				"DL": {
+					"Playability": "4 - Average",
+					"Consistency": "2 - Very Low",
+					"Interest": "4 - Average",
+					"Usability": "3 - Low"
+				},
+				"textComment": "5-2 is musically more interesting than 5-3\r\nI do not like the \"Xs\" in 5-1 and playing 1 string during the chord of A feels counterintuitive."
+			},
+			"sample2": {
+				"Reference": {
+					"Playability": "3 - Low",
+					"Consistency": "3 - Low",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"RB": {
+					"Playability": "4 - Average",
+					"Consistency": "5 - High",
+					"Interest": "4 - Average",
+					"Usability": "5 - High"
+				},
+				"DL": {
+					"Playability": "4 - Average",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"textComment": "In 2-1 the \"X\" in the score is saying \"play the strings, but muting them\". ( which is a different meaning than  the \"X\" had in first examples, where X was \"avoid plucking\".\r\n2-1 has more variety rhythmically than 2-2, 2-3 and therefore a bit more difficult (a bit more to practise) to play it exactly. In the score/tab the strumming direction (even if strumming with  pick) is not indicated but suggested by how many strings and which strings the strums encompases. In the first measure you will be required to strum 5, something 4 and sometimes 3 notes. That is difficult to play accurately. \r\nin 2-2 the \"X\" feels like meaning \"avoid plucking this\"..I do not like it. I prefer how it is notated in 2-3\r\nin 2-3 there are not X and it feels the best notation"
+			},
+			"sample3": {
+				"Reference": {
+					"Playability": "5 - High",
+					"Consistency": "5 - High",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"RB": {
+					"Playability": "6 - Very High",
+					"Consistency": "6 - Very High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"DL": {
+					"Playability": "4 - Average",
+					"Consistency": "2 - Very Low",
+					"Interest": "3 - Low",
+					"Usability": "3 - Low"
+				},
+				"textComment": "tablature 1-1: The Am chord is the only one missing the bass note, and therefore looks/feels as an error (therefore usability and consistency is low). The last G7 implies skipping the 2nd string, and it feels inconsistent with how the rest of chords are plucked.  To leave a string \"unmentioned\" in the tab or to mark it as a \"X\" can be quivalent..although the \"X\" feels inituitively more compulsory to not pluck. **BUT**an \"X\" in the score feels easier to missinterpret: an X in the score can sometimes mean that the string was plucked without any recognizeable  pitch/note ( like plucked AND muted). Sometimes an X on 3 or more strings indicate \"chasquido\", which is some kind of stacatto strumming providing a rhythmic element. Chasquido has been defined as a percussive effect generated by striking the strings with the external part of the thumb and the internal part of the wrist, producing a short, muted, high-pitched clicking sound. Even in GuitarPro a X notehead is intended for other uses that just  stating \"shall not be played\".\r\n\r\n\r\ntablature 1-2 The Am has now a bass. The C chord has a G on the base which feels inconsistent with how the rest of the chord are played.\r\nTablature 1-3 look very much like 1-2.They feel/look the best. Although I would still make it more playable (and more consistant) by fixing the last chord (adding a note on the 2nd string) and questioning if the C is the only chord with a bass which is not the root."
+			},
+			"sample4": {
+				"Reference": {
+					"Playability": "6 - Very High",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"RB": {
+					"Playability": "6 - Very High",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"DL": {
+					"Playability": "5 - High",
+					"Consistency": "3 - Low",
+					"Interest": "4 - Average",
+					"Usability": "3 - Low"
+				},
+				"textComment": "in 4-1 I see for the first time directions in the strumming (pick/plectrum direction). Before you needed to \"guessing\" the direction. (for example: an upward movement will more like strum strings 3,2,1)\r\nRhythymically 4-1 and 4-3 are more consequent, simpler than 4-2\r\n4-2 is not very conseguent: there is a D/F# but the bass F# is not played ( but shown in the chord diagram).\r\n4-3 has the highest consistency. in 4-2 the two Ems in measure 3 are strummed differently..which makes it a bit less consequent.\r\n4-3 is not perfectly consequent: the high pitches notes sometime are the same in 3 beats, sometimes they Differ (G,G,D followed by EEE, and finally  FFE. I still give it a high level of consistency."
+			},
+			"sample5": {
+				"Reference": {
+					"Playability": "6 - Very High",
+					"Consistency": "6 - Very High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"RB": {
+					"Playability": "4 - Average",
+					"Consistency": "5 - High",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"DL": {
+					"Playability": "6 - Very High",
+					"Consistency": "2 - Very Low",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"textComment": "in this group the ryhthmic patterns remain the same among measures. This makes it easier to learn and play (higher playability).\r\nIn 3-2 the \"X:s\" on the D in last measure feel innecessary. They mean \"do not pluck\" like a courtesy reminder....but they do not appear consistently.(on the D but not the A in last measure)\r\nIn 3-3 the last measure....to request strumming sometimes 2 strings, sometimes 3 and sometimes 4 strings feels like a bit too (unnecessary) difficult to play exactly live."
+			}
+		}
+	},
+	"81": {
+		"age": "56",
+		"country": "Greece",
+		"gender": "MALE",
+		"mainGuitar": "Electric Guitar",
+		"readRhythm": "Easily",
+		"readStandardNotation": "Easily",
+		"readChords": "Easily",
+		"guitarLevel": 5,
+		"mainStyle": "Rock",
+		"playsElectricGuitar": "Yes",
+		"playsClassicalGuitar": "No",
+		"playsFolkGuitar": "No",
+		"yearsDailyPractice": "10 or more",
+		"dailyHoursPractice": "2",
+		"yearsMusicTheory": "7 or more",
+		"yearsInstrumentTraining": "10 or more",
+		"numberInstrumentsPlayed": "6 or more",
+		"sampleRatings": {
+			"sample1": {
+				"Reference": {
+					"Playability": "3 - Low",
+					"Consistency": "3 - Low",
+					"Interest": "3 - Low",
+					"Usability": "4 - Average"
+				},
+				"RB": {
+					"Playability": "3 - Low",
+					"Consistency": "3 - Low",
+					"Interest": "3 - Low",
+					"Usability": "4 - Average"
+				},
+				"DL": {
+					"Playability": "3 - Low",
+					"Consistency": "3 - Low",
+					"Interest": "3 - Low",
+					"Usability": "4 - Average"
+				},
+				"textComment": ""
+			},
+			"sample2": {
+				"Reference": {
+					"Playability": "3 - Low",
+					"Consistency": "3 - Low",
+					"Interest": "3 - Low",
+					"Usability": "4 - Average"
+				},
+				"RB": {
+					"Playability": "3 - Low",
+					"Consistency": "3 - Low",
+					"Interest": "3 - Low",
+					"Usability": "4 - Average"
+				},
+				"DL": {
+					"Playability": "3 - Low",
+					"Consistency": "3 - Low",
+					"Interest": "3 - Low",
+					"Usability": "4 - Average"
+				},
+				"textComment": ""
+			},
+			"sample3": {
+				"Reference": {
+					"Playability": "3 - Low",
+					"Consistency": "3 - Low",
+					"Interest": "3 - Low",
+					"Usability": "4 - Average"
+				},
+				"RB": {
+					"Playability": "3 - Low",
+					"Consistency": "3 - Low",
+					"Interest": "3 - Low",
+					"Usability": "4 - Average"
+				},
+				"DL": {
+					"Playability": "3 - Low",
+					"Consistency": "3 - Low",
+					"Interest": "3 - Low",
+					"Usability": "4 - Average"
+				},
+				"textComment": ""
+			},
+			"sample4": {
+				"Reference": {
+					"Playability": "3 - Low",
+					"Consistency": "3 - Low",
+					"Interest": "3 - Low",
+					"Usability": "4 - Average"
+				},
+				"RB": {
+					"Playability": "3 - Low",
+					"Consistency": "3 - Low",
+					"Interest": "3 - Low",
+					"Usability": "4 - Average"
+				},
+				"DL": {
+					"Playability": "2 - Very Low",
+					"Consistency": "3 - Low",
+					"Interest": "3 - Low",
+					"Usability": "5 - High"
+				},
+				"textComment": ""
+			},
+			"sample5": {
+				"Reference": {
+					"Playability": "3 - Low",
+					"Consistency": "3 - Low",
+					"Interest": "3 - Low",
+					"Usability": "4 - Average"
+				},
+				"RB": {
+					"Playability": "3 - Low",
+					"Consistency": "3 - Low",
+					"Interest": "3 - Low",
+					"Usability": "4 - Average"
+				},
+				"DL": {
+					"Playability": "3 - Low",
+					"Consistency": "3 - Low",
+					"Interest": "3 - Low",
+					"Usability": "4 - Average"
+				},
+				"textComment": ""
+			}
+		}
+	},
+	"83": {
+		"age": "47",
+		"country": "Czechia",
+		"gender": "MALE",
+		"mainGuitar": "Electric Guitar",
+		"readRhythm": "Somewhat easily",
+		"readStandardNotation": "Not easily",
+		"readChords": "Easily",
+		"guitarLevel": 3,
+		"mainStyle": "Rock",
+		"playsElectricGuitar": "Yes",
+		"playsClassicalGuitar": "Yes",
+		"playsFolkGuitar": "No",
+		"yearsDailyPractice": "10 or more",
+		"dailyHoursPractice": "1",
+		"yearsMusicTheory": "0",
+		"yearsInstrumentTraining": "2",
+		"numberInstrumentsPlayed": "3",
+		"sampleRatings": {
+			"sample1": {
+				"Reference": {
+					"Playability": "5 - High",
+					"Consistency": "5 - High",
+					"Interest": "6 - Very High",
+					"Usability": "7 - Extremely High"
+				},
+				"RB": {
+					"Playability": "6 - Very High",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "7 - Extremely High"
+				},
+				"DL": {
+					"Playability": "5 - High",
+					"Consistency": "4 - Average",
+					"Interest": "3 - Low",
+					"Usability": "7 - Extremely High"
+				},
+				"textComment": ""
+			},
+			"sample2": {
+				"Reference": {
+					"Playability": "6 - Very High",
+					"Consistency": "5 - High",
+					"Interest": "4 - Average",
+					"Usability": "6 - Very High"
+				},
+				"RB": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "5 - High",
+					"Usability": "7 - Extremely High"
+				},
+				"DL": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "4 - Average",
+					"Interest": "5 - High",
+					"Usability": "7 - Extremely High"
+				},
+				"textComment": ""
+			},
+			"sample3": {
+				"Reference": {
+					"Playability": "5 - High",
+					"Consistency": "5 - High",
+					"Interest": "6 - Very High",
+					"Usability": "7 - Extremely High"
+				},
+				"RB": {
+					"Playability": "5 - High",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "7 - Extremely High"
+				},
+				"DL": {
+					"Playability": "5 - High",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "7 - Extremely High"
+				},
+				"textComment": ""
+			},
+			"sample4": {
+				"Reference": {
+					"Playability": "5 - High",
+					"Consistency": "4 - Average",
+					"Interest": "3 - Low",
+					"Usability": "7 - Extremely High"
+				},
+				"RB": {
+					"Playability": "6 - Very High",
+					"Consistency": "4 - Average",
+					"Interest": "3 - Low",
+					"Usability": "7 - Extremely High"
+				},
+				"DL": {
+					"Playability": "4 - Average",
+					"Consistency": "5 - High",
+					"Interest": "3 - Low",
+					"Usability": "7 - Extremely High"
+				},
+				"textComment": ""
+			},
+			"sample5": {
+				"Reference": {
+					"Playability": "5 - High",
+					"Consistency": "5 - High",
+					"Interest": "4 - Average",
+					"Usability": "7 - Extremely High"
+				},
+				"RB": {
+					"Playability": "5 - High",
+					"Consistency": "5 - High",
+					"Interest": "4 - Average",
+					"Usability": "7 - Extremely High"
+				},
+				"DL": {
+					"Playability": "5 - High",
+					"Consistency": "5 - High",
+					"Interest": "4 - Average",
+					"Usability": "7 - Extremely High"
+				},
+				"textComment": ""
+			}
+		}
+	},
+	"84": {
+		"age": "55",
+		"country": "Italy",
+		"gender": "MALE",
+		"mainGuitar": "Classical Guitar (Nylon strings)",
+		"readRhythm": "Somewhat easily",
+		"readStandardNotation": "Somewhat easily",
+		"readChords": "Somewhat easily",
+		"guitarLevel": 3,
+		"mainStyle": "Classical Music",
+		"playsElectricGuitar": "Yes",
+		"playsClassicalGuitar": "Yes",
+		"playsFolkGuitar": "No",
+		"yearsDailyPractice": "4-5",
+		"dailyHoursPractice": "1",
+		"yearsMusicTheory": "4-6",
+		"yearsInstrumentTraining": "3-5",
+		"numberInstrumentsPlayed": "3",
+		"sampleRatings": {
+			"sample1": {
+				"Reference": {
+					"Playability": "6 - Very High",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"RB": {
+					"Playability": "5 - High",
+					"Consistency": "5 - High",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"DL": {
+					"Playability": "3 - Low",
+					"Consistency": "4 - Average",
+					"Interest": "5 - High",
+					"Usability": "2 - Very Low"
+				},
+				"textComment": ""
+			},
+			"sample2": {
+				"Reference": {
+					"Playability": "3 - Low",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "3 - Low"
+				},
+				"RB": {
+					"Playability": "4 - Average",
+					"Consistency": "4 - Average",
+					"Interest": "5 - High",
+					"Usability": "4 - Average"
+				},
+				"DL": {
+					"Playability": "2 - Very Low",
+					"Consistency": "3 - Low",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"textComment": ""
+			},
+			"sample3": {
+				"Reference": {
+					"Playability": "4 - Average",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"RB": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "3 - Low",
+					"Interest": "3 - Low",
+					"Usability": "6 - Very High"
+				},
+				"DL": {
+					"Playability": "4 - Average",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "3 - Low"
+				},
+				"textComment": ""
+			},
+			"sample4": {
+				"Reference": {
+					"Playability": "6 - Very High",
+					"Consistency": "5 - High",
+					"Interest": "4 - Average",
+					"Usability": "5 - High"
+				},
+				"RB": {
+					"Playability": "5 - High",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"DL": {
+					"Playability": "3 - Low",
+					"Consistency": "3 - Low",
+					"Interest": "3 - Low",
+					"Usability": "2 - Very Low"
+				},
+				"textComment": ""
+			},
+			"sample5": {
+				"Reference": {
+					"Playability": "6 - Very High",
+					"Consistency": "4 - Average",
+					"Interest": "5 - High",
+					"Usability": "4 - Average"
+				},
+				"RB": {
+					"Playability": "6 - Very High",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"DL": {
+					"Playability": "5 - High",
+					"Consistency": "4 - Average",
+					"Interest": "5 - High",
+					"Usability": "4 - Average"
+				},
+				"textComment": ""
+			}
+		}
+	},
+	"88": {
+		"age": "60",
+		"country": "United States of America",
+		"gender": "MALE",
+		"mainGuitar": "Electric Guitar",
+		"readRhythm": "Easily",
+		"readStandardNotation": "Easily",
+		"readChords": "Easily",
+		"guitarLevel": 5,
+		"mainStyle": "Jazz",
+		"playsElectricGuitar": "Yes",
+		"playsClassicalGuitar": "Yes",
+		"playsFolkGuitar": "Yes",
+		"yearsDailyPractice": "10 or more",
+		"dailyHoursPractice": "5 or more",
+		"yearsMusicTheory": "7 or more",
+		"yearsInstrumentTraining": "10 or more",
+		"numberInstrumentsPlayed": "3",
+		"sampleRatings": {
+			"sample1": {
+				"Reference": {
+					"Playability": "5 - High",
+					"Consistency": "5 - High",
+					"Interest": "4 - Average",
+					"Usability": "5 - High"
+				},
+				"RB": {
+					"Playability": "4 - Average",
+					"Consistency": "5 - High",
+					"Interest": "3 - Low",
+					"Usability": "6 - Very High"
+				},
+				"DL": {
+					"Playability": "4 - Average",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "6 - Very High"
+				},
+				"textComment": ""
+			},
+			"sample2": {
+				"Reference": {
+					"Playability": "3 - Low",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "5 - High"
+				},
+				"RB": {
+					"Playability": "4 - Average",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "3 - Low"
+				},
+				"DL": {
+					"Playability": "5 - High",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"textComment": ""
+			},
+			"sample3": {
+				"Reference": {
+					"Playability": "4 - Average",
+					"Consistency": "3 - Low",
+					"Interest": "5 - High",
+					"Usability": "4 - Average"
+				},
+				"RB": {
+					"Playability": "5 - High",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"DL": {
+					"Playability": "4 - Average",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"textComment": ""
+			},
+			"sample4": {
+				"Reference": {
+					"Playability": "4 - Average",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"RB": {
+					"Playability": "3 - Low",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"DL": {
+					"Playability": "4 - Average",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "6 - Very High"
+				},
+				"textComment": ""
+			},
+			"sample5": {
+				"Reference": {
+					"Playability": "3 - Low",
+					"Consistency": "3 - Low",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"RB": {
+					"Playability": "4 - Average",
+					"Consistency": "4 - Average",
+					"Interest": "3 - Low",
+					"Usability": "3 - Low"
+				},
+				"DL": {
+					"Playability": "4 - Average",
+					"Consistency": "3 - Low",
+					"Interest": "4 - Average",
+					"Usability": "3 - Low"
+				},
+				"textComment": ""
+			}
+		}
+	},
+	"92": {
+		"age": "29",
+		"country": "France",
+		"gender": "MALE",
+		"mainGuitar": "Electric Guitar",
+		"readRhythm": "Easily",
+		"readStandardNotation": "Easily",
+		"readChords": "Easily",
+		"guitarLevel": 4,
+		"mainStyle": "Other",
+		"playsElectricGuitar": "Yes",
+		"playsClassicalGuitar": "No",
+		"playsFolkGuitar": "Yes",
+		"yearsDailyPractice": "10 or more",
+		"dailyHoursPractice": "5 or more",
+		"yearsMusicTheory": "7 or more",
+		"yearsInstrumentTraining": "6-9",
+		"numberInstrumentsPlayed": "3",
+		"sampleRatings": {
+			"sample1": {
+				"Reference": {
+					"Playability": "5 - High",
+					"Consistency": "6 - Very High",
+					"Interest": "6 - Very High",
+					"Usability": "6 - Very High"
+				},
+				"RB": {
+					"Playability": "6 - Very High",
+					"Consistency": "3 - Low",
+					"Interest": "2 - Very Low",
+					"Usability": "4 - Average"
+				},
+				"DL": {
+					"Playability": "6 - Very High",
+					"Consistency": "6 - Very High",
+					"Interest": "6 - Very High",
+					"Usability": "6 - Very High"
+				},
+				"textComment": "Les deux premières semblent réaliste, la troisième un peu plus bizarre, avec des notes étrangères qui sont males amenées. Le tout reste jouable plutôt aisément. La précision des death note sur la première est plutôt inutile; c'est plutôt implicite de manière générale et à tendance à alourdir la lecture. "
+			},
+			"sample2": {
+				"Reference": {
+					"Playability": "5 - High",
+					"Consistency": "6 - Very High",
+					"Interest": "6 - Very High",
+					"Usability": "5 - High"
+				},
+				"RB": {
+					"Playability": "6 - Very High",
+					"Consistency": "6 - Very High",
+					"Interest": "6 - Very High",
+					"Usability": "6 - Very High"
+				},
+				"DL": {
+					"Playability": "5 - High",
+					"Consistency": "6 - Very High",
+					"Interest": "6 - Very High",
+					"Usability": "5 - High"
+				},
+				"textComment": "La première semble irréaliste en terme de nuances. Tous les accords semblent être joués avec exactement le même nombre de notes, sans tenir compte des coups de médiators. La deuxième corrige ça  en partie et la troisième a des soucis avec les death-notes notamment sur le G/F#"
+			},
+			"sample3": {
+				"Reference": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "7 - Extremely High",
+					"Usability": "7 - Extremely High"
+				},
+				"RB": {
+					"Playability": "5 - High",
+					"Consistency": "2 - Very Low",
+					"Interest": "1 - Extremely Low",
+					"Usability": "3 - Low"
+				},
+				"DL": {
+					"Playability": "3 - Low",
+					"Consistency": "3 - Low",
+					"Interest": "3 - Low",
+					"Usability": "3 - Low"
+				},
+				"textComment": "De manière générale c'est injouable en l'état, si on joue aux doigts et pas au médiator il nous manque des doigts, et si on joue au médiator les death notes ne sont pas placés au bon endroit, des fois il en manque, et certaines sont inutiles"
+			},
+			"sample4": {
+				"Reference": {
+					"Playability": "3 - Low",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "3 - Low"
+				},
+				"RB": {
+					"Playability": "3 - Low",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "4 - Average"
+				},
+				"DL": {
+					"Playability": "3 - Low",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "4 - Average"
+				},
+				"textComment": "L'aspect rythmique du deuxième est illisible, mais la musicalité est cohérente. La première et très bien, la troisième semble très étrange et très peu musicale, mais bien écrite."
+			},
+			"sample5": {
+				"Reference": {
+					"Playability": "3 - Low",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "3 - Low"
+				},
+				"RB": {
+					"Playability": "3 - Low",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "3 - Low"
+				},
+				"DL": {
+					"Playability": "3 - Low",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "3 - Low"
+				},
+				"textComment": "A part la taille des diagrammes je ne vois pa de différence, je préfère la version 1.  C'est relativement étrange dans la jouabilité, le pattern implique un jeu en strumming avec des coups vers le bas sur les temps et des coups vers le haut sur les contre temps, et le temps suivant, cela suggère plutôt un jeu de double-croches avec premières et torisième doubles vers le bas et deuxième et quatrième vers le haut. Ce qui est contre intuitif dans une immense majorité de cas de figures"
+			}
+		}
+	},
+	"95": {
+		"age": "67",
+		"country": "Netherlands",
+		"gender": "MALE",
+		"mainGuitar": "Classical Guitar (Nylon strings)",
+		"readRhythm": "Easily",
+		"readStandardNotation": "Easily",
+		"readChords": "Easily",
+		"guitarLevel": 5,
+		"mainStyle": "Classical Music",
+		"playsElectricGuitar": "No",
+		"playsClassicalGuitar": "Yes",
+		"playsFolkGuitar": "No",
+		"yearsDailyPractice": "10 or more",
+		"dailyHoursPractice": "5 or more",
+		"yearsMusicTheory": "7 or more",
+		"yearsInstrumentTraining": "10 or more",
+		"numberInstrumentsPlayed": "1",
+		"sampleRatings": {
+			"sample1": {
+				"Reference": {
+					"Playability": "6 - Very High",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"RB": {
+					"Playability": "5 - High",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"DL": {
+					"Playability": "4 - Average",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"textComment": "Tab 3-3 has most consistency in use of full chords and use of melodic motive"
+			},
+			"sample2": {
+				"Reference": {
+					"Playability": "4 - Average",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"RB": {
+					"Playability": "6 - Very High",
+					"Consistency": "6 - Very High",
+					"Interest": "6 - Very High",
+					"Usability": "6 - Very High"
+				},
+				"DL": {
+					"Playability": "6 - Very High",
+					"Consistency": "6 - Very High",
+					"Interest": "6 - Very High",
+					"Usability": "6 - Very High"
+				},
+				"textComment": "The natural sound and execution of the chordprogression, also as it comes from the righthand strumming."
+			},
+			"sample3": {
+				"Reference": {
+					"Playability": "6 - Very High",
+					"Consistency": "3 - Low",
+					"Interest": "3 - Low",
+					"Usability": "3 - Low"
+				},
+				"RB": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "6 - Very High",
+					"Interest": "4 - Average",
+					"Usability": "3 - Low"
+				},
+				"DL": {
+					"Playability": "4 - Average",
+					"Consistency": "3 - Low",
+					"Interest": "3 - Low",
+					"Usability": "4 - Average"
+				},
+				"textComment": "In these progressions I would prefer a more basic and full use of \"normal\" chords, real bassnotes as much available"
+			},
+			"sample4": {
+				"Reference": {
+					"Playability": "5 - High",
+					"Consistency": "6 - Very High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"RB": {
+					"Playability": "5 - High",
+					"Consistency": "6 - Very High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"DL": {
+					"Playability": "4 - Average",
+					"Consistency": "4 - Average",
+					"Interest": "3 - Low",
+					"Usability": "3 - Low"
+				},
+				"textComment": "Tab 2-1 and 2-2 in fact don't follow up in first measure: there seems no musical connection.\r\nTab 2-3 indeed does follow up much better with the rhythmic pattern. Harmonically the proposed contination is a bit poor with just the ocatve notes."
+			},
+			"sample5": {
+				"Reference": {
+					"Playability": "5 - High",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"RB": {
+					"Playability": "5 - High",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"DL": {
+					"Playability": "5 - High",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"textComment": "In general these examples are straightforward. I don't expect students to very much watch exact details, and in fact musically there is not a big deal on how to sound / perform these examples differently. I only notice that the use of open strings in the moments just befóre chordchanging never seems to be notated, although this \"open strings moments\" are happening quite often in most guitarist's real performing. And which seems natural and okay in musical terms."
+			}
+		}
+	},
+	"96": {
+		"age": "60",
+		"country": "France",
+		"gender": "MALE",
+		"mainGuitar": "Electric Guitar",
+		"readRhythm": "Easily",
+		"readStandardNotation": "Easily",
+		"readChords": "Easily",
+		"guitarLevel": 5,
+		"mainStyle": "Pop",
+		"playsElectricGuitar": "Yes",
+		"playsClassicalGuitar": "Yes",
+		"playsFolkGuitar": "Yes",
+		"yearsDailyPractice": "10 or more",
+		"dailyHoursPractice": "5 or more",
+		"yearsMusicTheory": "7 or more",
+		"yearsInstrumentTraining": "10 or more",
+		"numberInstrumentsPlayed": "6 or more",
+		"sampleRatings": {
+			"sample1": {
+				"Reference": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "7 - Extremely High",
+					"Usability": "7 - Extremely High"
+				},
+				"RB": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "7 - Extremely High",
+					"Usability": "7 - Extremely High"
+				},
+				"DL": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "7 - Extremely High",
+					"Usability": "7 - Extremely High"
+				},
+				"textComment": ""
+			},
+			"sample2": {
+				"Reference": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "7 - Extremely High",
+					"Usability": "7 - Extremely High"
+				},
+				"RB": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "7 - Extremely High",
+					"Usability": "7 - Extremely High"
+				},
+				"DL": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "7 - Extremely High",
+					"Usability": "7 - Extremely High"
+				},
+				"textComment": "Pour l'ensemble des tablatures proposées, j'aurai ajouté les baisses/montes"
+			},
+			"sample3": {
+				"Reference": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "7 - Extremely High",
+					"Usability": "7 - Extremely High"
+				},
+				"RB": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "7 - Extremely High",
+					"Usability": "7 - Extremely High"
+				},
+				"DL": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "7 - Extremely High",
+					"Usability": "7 - Extremely High"
+				},
+				"textComment": ""
+			},
+			"sample4": {
+				"Reference": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "7 - Extremely High",
+					"Usability": "7 - Extremely High"
+				},
+				"RB": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "7 - Extremely High",
+					"Usability": "7 - Extremely High"
+				},
+				"DL": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "7 - Extremely High",
+					"Usability": "7 - Extremely High"
+				},
+				"textComment": ""
+			},
+			"sample5": {
+				"Reference": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "7 - Extremely High",
+					"Usability": "7 - Extremely High"
+				},
+				"RB": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "7 - Extremely High",
+					"Usability": "7 - Extremely High"
+				},
+				"DL": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "7 - Extremely High",
+					"Usability": "7 - Extremely High"
+				},
+				"textComment": ""
+			}
+		}
+	},
+	"97": {
+		"age": "36",
+		"country": "Serbia",
+		"gender": "MALE",
+		"mainGuitar": "Electric Guitar",
+		"readRhythm": "Easily",
+		"readStandardNotation": "Easily",
+		"readChords": "Easily",
+		"guitarLevel": 5,
+		"mainStyle": "Rock",
+		"playsElectricGuitar": "Yes",
+		"playsClassicalGuitar": "Yes",
+		"playsFolkGuitar": "Yes",
+		"yearsDailyPractice": "10 or more",
+		"dailyHoursPractice": "5 or more",
+		"yearsMusicTheory": "4-6",
+		"yearsInstrumentTraining": "6-9",
+		"numberInstrumentsPlayed": "1",
+		"sampleRatings": {
+			"sample1": {
+				"Reference": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "5 - High",
+					"Usability": "7 - Extremely High"
+				},
+				"RB": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "4 - Average",
+					"Usability": "7 - Extremely High"
+				},
+				"DL": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "3 - Low",
+					"Usability": "7 - Extremely High"
+				},
+				"textComment": ""
+			},
+			"sample2": {
+				"Reference": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "3 - Low",
+					"Usability": "7 - Extremely High"
+				},
+				"RB": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "1 - Extremely Low",
+					"Usability": "7 - Extremely High"
+				},
+				"DL": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "2 - Very Low",
+					"Usability": "7 - Extremely High"
+				},
+				"textComment": "It's generally easy to play. I find the first example (with quarter note followed by dotted eight) more interesting that the others."
+			},
+			"sample3": {
+				"Reference": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "2 - Very Low",
+					"Usability": "7 - Extremely High"
+				},
+				"RB": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "2 - Very Low",
+					"Usability": "7 - Extremely High"
+				},
+				"DL": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "3 - Low",
+					"Usability": "7 - Extremely High"
+				},
+				"textComment": ""
+			},
+			"sample4": {
+				"Reference": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "3 - Low",
+					"Usability": "7 - Extremely High"
+				},
+				"RB": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "3 - Low",
+					"Usability": "7 - Extremely High"
+				},
+				"DL": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "3 - Low",
+					"Usability": "7 - Extremely High"
+				},
+				"textComment": ""
+			},
+			"sample5": {
+				"Reference": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "3 - Low",
+					"Usability": "7 - Extremely High"
+				},
+				"RB": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "4 - Average",
+					"Interest": "3 - Low",
+					"Usability": "7 - Extremely High"
+				},
+				"DL": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "4 - Average",
+					"Interest": "3 - Low",
+					"Usability": "7 - Extremely High"
+				},
+				"textComment": ""
+			}
+		}
+	},
+	"98": {
+		"age": "58",
+		"country": "Spain",
+		"gender": "MALE",
+		"mainGuitar": "Classical Guitar (Nylon strings)",
+		"readRhythm": "Easily",
+		"readStandardNotation": "Easily",
+		"readChords": "Easily",
+		"guitarLevel": 4,
+		"mainStyle": "Jazz",
+		"playsElectricGuitar": "No",
+		"playsClassicalGuitar": "Yes",
+		"playsFolkGuitar": "Yes",
+		"yearsDailyPractice": null,
+		"dailyHoursPractice": null,
+		"yearsMusicTheory": null,
+		"yearsInstrumentTraining": null,
+		"numberInstrumentsPlayed": null,
+		"sampleRatings": {
+			"sample1": {
+				"Reference": {
+					"Playability": "6 - Very High",
+					"Consistency": "6 - Very High",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"RB": {
+					"Playability": "6 - Very High",
+					"Consistency": "6 - Very High",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"DL": {
+					"Playability": "5 - High",
+					"Consistency": "5 - High",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"textComment": ""
+			},
+			"sample2": {
+				"Reference": {
+					"Playability": "5 - High",
+					"Consistency": "5 - High",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"RB": {
+					"Playability": "6 - Very High",
+					"Consistency": "6 - Very High",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"DL": {
+					"Playability": "6 - Very High",
+					"Consistency": "6 - Very High",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"textComment": ""
+			},
+			"sample3": {
+				"Reference": {
+					"Playability": "6 - Very High",
+					"Consistency": "6 - Very High",
+					"Interest": "3 - Low",
+					"Usability": "4 - Average"
+				},
+				"RB": {
+					"Playability": "6 - Very High",
+					"Consistency": "6 - Very High",
+					"Interest": "3 - Low",
+					"Usability": "3 - Low"
+				},
+				"DL": {
+					"Playability": "3 - Low",
+					"Consistency": "3 - Low",
+					"Interest": "3 - Low",
+					"Usability": "3 - Low"
+				},
+				"textComment": ""
+			},
+			"sample4": {
+				"Reference": {
+					"Playability": "6 - Very High",
+					"Consistency": "6 - Very High",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"RB": {
+					"Playability": "6 - Very High",
+					"Consistency": "6 - Very High",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"DL": {
+					"Playability": "6 - Very High",
+					"Consistency": "6 - Very High",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"textComment": ""
+			},
+			"sample5": {
+				"Reference": {
+					"Playability": "",
+					"Consistency": "",
+					"Interest": "",
+					"Usability": ""
+				},
+				"RB": {
+					"Playability": "",
+					"Consistency": "",
+					"Interest": "",
+					"Usability": ""
+				},
+				"DL": {
+					"Playability": "",
+					"Consistency": "",
+					"Interest": "",
+					"Usability": ""
+				},
+				"textComment": ""
+			}
+		}
+	},
+	"104": {
+		"age": "52",
+		"country": "France",
+		"gender": "MALE",
+		"mainGuitar": "Electric Guitar",
+		"readRhythm": "Easily",
+		"readStandardNotation": "Somewhat easily",
+		"readChords": "Somewhat easily",
+		"guitarLevel": 4,
+		"mainStyle": "Rock",
+		"playsElectricGuitar": "Yes",
+		"playsClassicalGuitar": "No",
+		"playsFolkGuitar": "No",
+		"yearsDailyPractice": "10 or more",
+		"dailyHoursPractice": "3-4",
+		"yearsMusicTheory": "4-6",
+		"yearsInstrumentTraining": "10 or more",
+		"numberInstrumentsPlayed": "3",
+		"sampleRatings": {
+			"sample1": {
+				"Reference": {
+					"Playability": "5 - High",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "4 - Average"
+				},
+				"RB": {
+					"Playability": "5 - High",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"DL": {
+					"Playability": "4 - Average",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"textComment": ""
+			},
+			"sample2": {
+				"Reference": {
+					"Playability": "4 - Average",
+					"Consistency": "6 - Very High",
+					"Interest": "6 - Very High",
+					"Usability": "5 - High"
+				},
+				"RB": {
+					"Playability": "4 - Average",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"DL": {
+					"Playability": "5 - High",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "4 - Average"
+				},
+				"textComment": ""
+			},
+			"sample3": {
+				"Reference": {
+					"Playability": "6 - Very High",
+					"Consistency": "6 - Very High",
+					"Interest": "6 - Very High",
+					"Usability": "5 - High"
+				},
+				"RB": {
+					"Playability": "6 - Very High",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "3 - Low"
+				},
+				"DL": {
+					"Playability": "1 - Extremely Low",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "3 - Low"
+				},
+				"textComment": "X utilisé sur la tablature pour une note non jouée (au lieu d'une ghost note)"
+			},
+			"sample4": {
+				"Reference": {
+					"Playability": "5 - High",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"RB": {
+					"Playability": "6 - Very High",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"DL": {
+					"Playability": "5 - High",
+					"Consistency": "3 - Low",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"textComment": "2-1 temps très durs à lire sur la partition"
+			},
+			"sample5": {
+				"Reference": {
+					"Playability": "6 - Very High",
+					"Consistency": "6 - Very High",
+					"Interest": "6 - Very High",
+					"Usability": "5 - High"
+				},
+				"RB": {
+					"Playability": "6 - Very High",
+					"Consistency": "6 - Very High",
+					"Interest": "6 - Very High",
+					"Usability": "5 - High"
+				},
+				"DL": {
+					"Playability": "6 - Very High",
+					"Consistency": "6 - Very High",
+					"Interest": "6 - Very High",
+					"Usability": "4 - Average"
+				},
+				"textComment": ""
+			}
+		}
+	},
+	"107": {
+		"age": "28",
+		"country": "United States of America",
+		"gender": "MALE",
+		"mainGuitar": "Electric Guitar",
+		"readRhythm": "Easily",
+		"readStandardNotation": "Somewhat easily",
+		"readChords": "Easily",
+		"guitarLevel": 4,
+		"mainStyle": "Metal",
+		"playsElectricGuitar": "Yes",
+		"playsClassicalGuitar": "No",
+		"playsFolkGuitar": "No",
+		"yearsDailyPractice": "10 or more",
+		"dailyHoursPractice": "3-4",
+		"yearsMusicTheory": "0",
+		"yearsInstrumentTraining": "0",
+		"numberInstrumentsPlayed": "4",
+		"sampleRatings": {
+			"sample1": {
+				"Reference": {
+					"Playability": "4 - Average",
+					"Consistency": "7 - Extremely High",
+					"Interest": "6 - Very High",
+					"Usability": "6 - Very High"
+				},
+				"RB": {
+					"Playability": "4 - Average",
+					"Consistency": "6 - Very High",
+					"Interest": "4 - Average",
+					"Usability": "3 - Low"
+				},
+				"DL": {
+					"Playability": "4 - Average",
+					"Consistency": "3 - Low",
+					"Interest": "5 - High",
+					"Usability": "3 - Low"
+				},
+				"textComment": ""
+			},
+			"sample2": {
+				"Reference": {
+					"Playability": "4 - Average",
+					"Consistency": "7 - Extremely High",
+					"Interest": "6 - Very High",
+					"Usability": "6 - Very High"
+				},
+				"RB": {
+					"Playability": "3 - Low",
+					"Consistency": "7 - Extremely High",
+					"Interest": "7 - Extremely High",
+					"Usability": "6 - Very High"
+				},
+				"DL": {
+					"Playability": "4 - Average",
+					"Consistency": "4 - Average",
+					"Interest": "3 - Low",
+					"Usability": "5 - High"
+				},
+				"textComment": ""
+			},
+			"sample3": {
+				"Reference": {
+					"Playability": "4 - Average",
+					"Consistency": "4 - Average",
+					"Interest": "3 - Low",
+					"Usability": "5 - High"
+				},
+				"RB": {
+					"Playability": "3 - Low",
+					"Consistency": "1 - Extremely Low",
+					"Interest": "2 - Very Low",
+					"Usability": "1 - Extremely Low"
+				},
+				"DL": {
+					"Playability": "4 - Average",
+					"Consistency": "3 - Low",
+					"Interest": "3 - Low",
+					"Usability": "4 - Average"
+				},
+				"textComment": ""
+			},
+			"sample4": {
+				"Reference": {
+					"Playability": "3 - Low",
+					"Consistency": "5 - High",
+					"Interest": "4 - Average",
+					"Usability": "3 - Low"
+				},
+				"RB": {
+					"Playability": "3 - Low",
+					"Consistency": "5 - High",
+					"Interest": "4 - Average",
+					"Usability": "3 - Low"
+				},
+				"DL": {
+					"Playability": "5 - High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "4 - Average",
+					"Usability": "5 - High"
+				},
+				"textComment": ""
+			},
+			"sample5": {
+				"Reference": {
+					"Playability": "4 - Average",
+					"Consistency": "7 - Extremely High",
+					"Interest": "5 - High",
+					"Usability": "7 - Extremely High"
+				},
+				"RB": {
+					"Playability": "4 - Average",
+					"Consistency": "7 - Extremely High",
+					"Interest": "7 - Extremely High",
+					"Usability": "7 - Extremely High"
+				},
+				"DL": {
+					"Playability": "4 - Average",
+					"Consistency": "7 - Extremely High",
+					"Interest": "7 - Extremely High",
+					"Usability": "7 - Extremely High"
+				},
+				"textComment": ""
+			}
+		}
+	},
+	"110": {
+		"age": "41",
+		"country": "France",
+		"gender": "MALE",
+		"mainGuitar": "Electric Guitar",
+		"readRhythm": "Somewhat easily",
+		"readStandardNotation": "Somewhat easily",
+		"readChords": "Somewhat easily",
+		"guitarLevel": 3,
+		"mainStyle": "Metal",
+		"playsElectricGuitar": "Yes",
+		"playsClassicalGuitar": "No",
+		"playsFolkGuitar": "No",
+		"yearsDailyPractice": "10 or more",
+		"dailyHoursPractice": "2",
+		"yearsMusicTheory": "0",
+		"yearsInstrumentTraining": "0",
+		"numberInstrumentsPlayed": "1",
+		"sampleRatings": {
+			"sample1": {
+				"Reference": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "6 - Very High",
+					"Usability": "7 - Extremely High"
+				},
+				"RB": {
+					"Playability": "6 - Very High",
+					"Consistency": "6 - Very High",
+					"Interest": "5 - High",
+					"Usability": "6 - Very High"
+				},
+				"DL": {
+					"Playability": "3 - Low",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"textComment": ""
+			},
+			"sample2": {
+				"Reference": {
+					"Playability": "4 - Average",
+					"Consistency": "5 - High",
+					"Interest": "3 - Low",
+					"Usability": "3 - Low"
+				},
+				"RB": {
+					"Playability": "4 - Average",
+					"Consistency": "4 - Average",
+					"Interest": "3 - Low",
+					"Usability": "3 - Low"
+				},
+				"DL": {
+					"Playability": "4 - Average",
+					"Consistency": "2 - Very Low",
+					"Interest": "3 - Low",
+					"Usability": "3 - Low"
+				},
+				"textComment": ""
+			},
+			"sample3": {
+				"Reference": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "2 - Very Low",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"RB": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "4 - Average",
+					"Interest": "2 - Very Low",
+					"Usability": "2 - Very Low"
+				},
+				"DL": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"textComment": ""
+			},
+			"sample4": {
+				"Reference": {
+					"Playability": "6 - Very High",
+					"Consistency": "6 - Very High",
+					"Interest": "6 - Very High",
+					"Usability": "6 - Very High"
+				},
+				"RB": {
+					"Playability": "6 - Very High",
+					"Consistency": "6 - Very High",
+					"Interest": "6 - Very High",
+					"Usability": "6 - Very High"
+				},
+				"DL": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "7 - Extremely High",
+					"Usability": "7 - Extremely High"
+				},
+				"textComment": ""
+			},
+			"sample5": {
+				"Reference": {
+					"Playability": "6 - Very High",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"RB": {
+					"Playability": "4 - Average",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"DL": {
+					"Playability": "6 - Very High",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"textComment": ""
+			}
+		}
+	},
+	"113": {
+		"age": "54",
+		"country": "Canada",
+		"gender": "MALE",
+		"mainGuitar": "Classical Guitar (Nylon strings)",
+		"readRhythm": "Easily",
+		"readStandardNotation": "Easily",
+		"readChords": "Easily",
+		"guitarLevel": 5,
+		"mainStyle": "Classical Music",
+		"playsElectricGuitar": "Yes",
+		"playsClassicalGuitar": "Yes",
+		"playsFolkGuitar": "Yes",
+		"yearsDailyPractice": "10 or more",
+		"dailyHoursPractice": "5 or more",
+		"yearsMusicTheory": "2",
+		"yearsInstrumentTraining": "10 or more",
+		"numberInstrumentsPlayed": "4",
+		"sampleRatings": {
+			"sample1": {
+				"Reference": {
+					"Playability": "3 - Low",
+					"Consistency": "6 - Very High",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"RB": {
+					"Playability": "5 - High",
+					"Consistency": "5 - High",
+					"Interest": "3 - Low",
+					"Usability": "2 - Very Low"
+				},
+				"DL": {
+					"Playability": "3 - Low",
+					"Consistency": "3 - Low",
+					"Interest": "2 - Very Low",
+					"Usability": "2 - Very Low"
+				},
+				"textComment": "Melodie, rythme, intérêt "
+			},
+			"sample2": {
+				"Reference": {
+					"Playability": "5 - High",
+					"Consistency": "5 - High",
+					"Interest": "3 - Low",
+					"Usability": "5 - High"
+				},
+				"RB": {
+					"Playability": "5 - High",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"DL": {
+					"Playability": "6 - Very High",
+					"Consistency": "4 - Average",
+					"Interest": "3 - Low",
+					"Usability": "3 - Low"
+				},
+				"textComment": "harmonie, rythme, syncopation, jeu de plectre"
+			},
+			"sample3": {
+				"Reference": {
+					"Playability": "6 - Very High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "7 - Extremely High",
+					"Usability": "7 - Extremely High"
+				},
+				"RB": {
+					"Playability": "4 - Average",
+					"Consistency": "5 - High",
+					"Interest": "3 - Low",
+					"Usability": "4 - Average"
+				},
+				"DL": {
+					"Playability": "6 - Very High",
+					"Consistency": "6 - Very High",
+					"Interest": "5 - High",
+					"Usability": "6 - Very High"
+				},
+				"textComment": "harmonie, mélodie, doigtés "
+			},
+			"sample4": {
+				"Reference": {
+					"Playability": "6 - Very High",
+					"Consistency": "6 - Very High",
+					"Interest": "5 - High",
+					"Usability": "6 - Very High"
+				},
+				"RB": {
+					"Playability": "5 - High",
+					"Consistency": "6 - Very High",
+					"Interest": "4 - Average",
+					"Usability": "5 - High"
+				},
+				"DL": {
+					"Playability": "6 - Very High",
+					"Consistency": "5 - High",
+					"Interest": "3 - Low",
+					"Usability": "2 - Very Low"
+				},
+				"textComment": "harmonie, technique main droite, esthétique "
+			},
+			"sample5": {
+				"Reference": {
+					"Playability": "6 - Very High",
+					"Consistency": "5 - High",
+					"Interest": "3 - Low",
+					"Usability": "4 - Average"
+				},
+				"RB": {
+					"Playability": "6 - Very High",
+					"Consistency": "2 - Very Low",
+					"Interest": "1 - Extremely Low",
+					"Usability": "3 - Low"
+				},
+				"DL": {
+					"Playability": "5 - High",
+					"Consistency": "6 - Very High",
+					"Interest": "3 - Low",
+					"Usability": "4 - Average"
+				},
+				"textComment": "harmonie, rythme "
+			}
+		}
+	},
+	"116": {
+		"age": "28",
+		"country": "France",
+		"gender": "MALE",
+		"mainGuitar": "Electric Guitar",
+		"readRhythm": "Easily",
+		"readStandardNotation": "Not easily",
+		"readChords": "Easily",
+		"guitarLevel": 4,
+		"mainStyle": "Metal",
+		"playsElectricGuitar": "Yes",
+		"playsClassicalGuitar": "Yes",
+		"playsFolkGuitar": "Yes",
+		"yearsDailyPractice": "10 or more",
+		"dailyHoursPractice": "2",
+		"yearsMusicTheory": "1",
+		"yearsInstrumentTraining": "3-5",
+		"numberInstrumentsPlayed": "1",
+		"sampleRatings": {
+			"sample1": {
+				"Reference": {
+					"Playability": "5 - High",
+					"Consistency": "5 - High",
+					"Interest": "6 - Very High",
+					"Usability": "5 - High"
+				},
+				"RB": {
+					"Playability": "5 - High",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"DL": {
+					"Playability": "4 - Average",
+					"Consistency": "5 - High",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"textComment": ""
+			},
+			"sample2": {
+				"Reference": {
+					"Playability": "5 - High",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"RB": {
+					"Playability": "6 - Very High",
+					"Consistency": "6 - Very High",
+					"Interest": "4 - Average",
+					"Usability": "5 - High"
+				},
+				"DL": {
+					"Playability": "6 - Very High",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"textComment": ""
+			},
+			"sample3": {
+				"Reference": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"RB": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "2 - Very Low",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"DL": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"textComment": ""
+			},
+			"sample4": {
+				"Reference": {
+					"Playability": "5 - High",
+					"Consistency": "6 - Very High",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"RB": {
+					"Playability": "6 - Very High",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"DL": {
+					"Playability": "5 - High",
+					"Consistency": "6 - Very High",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"textComment": ""
+			},
+			"sample5": {
+				"Reference": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "5 - High",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"RB": {
+					"Playability": "6 - Very High",
+					"Consistency": "6 - Very High",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"DL": {
+					"Playability": "6 - Very High",
+					"Consistency": "6 - Very High",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"textComment": ""
+			}
+		}
+	},
+	"130": {
+		"age": "56",
+		"country": "Brazil",
+		"gender": "MALE",
+		"mainGuitar": "Classical Guitar (Nylon strings)",
+		"readRhythm": "Easily",
+		"readStandardNotation": "Easily",
+		"readChords": "Easily",
+		"guitarLevel": 5,
+		"mainStyle": "Classical Music",
+		"playsElectricGuitar": "No",
+		"playsClassicalGuitar": "Yes",
+		"playsFolkGuitar": "No",
+		"yearsDailyPractice": "10 or more",
+		"dailyHoursPractice": "5 or more",
+		"yearsMusicTheory": "7 or more",
+		"yearsInstrumentTraining": "10 or more",
+		"numberInstrumentsPlayed": "6 or more",
+		"sampleRatings": {
+			"sample1": {
+				"Reference": {
+					"Playability": "4 - Average",
+					"Consistency": "7 - Extremely High",
+					"Interest": "5 - High",
+					"Usability": "6 - Very High"
+				},
+				"RB": {
+					"Playability": "4 - Average",
+					"Consistency": "7 - Extremely High",
+					"Interest": "6 - Very High",
+					"Usability": "7 - Extremely High"
+				},
+				"DL": {
+					"Playability": "3 - Low",
+					"Consistency": "4 - Average",
+					"Interest": "7 - Extremely High",
+					"Usability": "6 - Very High"
+				},
+				"textComment": "INTERMEDIARIO, CLARO "
+			},
+			"sample2": {
+				"Reference": {
+					"Playability": "4 - Average",
+					"Consistency": "6 - Very High",
+					"Interest": "5 - High",
+					"Usability": "7 - Extremely High"
+				},
+				"RB": {
+					"Playability": "2 - Very Low",
+					"Consistency": "4 - Average",
+					"Interest": "5 - High",
+					"Usability": "6 - Very High"
+				},
+				"DL": {
+					"Playability": "4 - Average",
+					"Consistency": "5 - High",
+					"Interest": "6 - Very High",
+					"Usability": "7 - Extremely High"
+				},
+				"textComment": "MUSICA POP, SEQUENCIA USADA EM POP "
+			},
+			"sample3": {
+				"Reference": {
+					"Playability": "2 - Very Low",
+					"Consistency": "3 - Low",
+					"Interest": "5 - High",
+					"Usability": "6 - Very High"
+				},
+				"RB": {
+					"Playability": "2 - Very Low",
+					"Consistency": "3 - Low",
+					"Interest": "4 - Average",
+					"Usability": "6 - Very High"
+				},
+				"DL": {
+					"Playability": "3 - Low",
+					"Consistency": "4 - Average",
+					"Interest": "6 - Very High",
+					"Usability": "7 - Extremely High"
+				},
+				"textComment": "são fáceis, otimos para estudo! O audio mais claro\r\n"
+			},
+			"sample4": {
+				"Reference": {
+					"Playability": "1 - Extremely Low",
+					"Consistency": "4 - Average",
+					"Interest": "5 - High",
+					"Usability": "7 - Extremely High"
+				},
+				"RB": {
+					"Playability": "2 - Very Low",
+					"Consistency": "4 - Average",
+					"Interest": "6 - Very High",
+					"Usability": "7 - Extremely High"
+				},
+				"DL": {
+					"Playability": "1 - Extremely Low",
+					"Consistency": "2 - Very Low",
+					"Interest": "2 - Very Low",
+					"Usability": "5 - High"
+				},
+				"textComment": "fÁCIUL TAMBÉM USO PARA ESTUDO, ESTÁ CLARO E CONSISO "
+			},
+			"sample5": {
+				"Reference": {
+					"Playability": "4 - Average",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"RB": {
+					"Playability": "4 - Average",
+					"Consistency": "6 - Very High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"DL": {
+					"Playability": "4 - Average",
+					"Consistency": "3 - Low",
+					"Interest": "6 - Very High",
+					"Usability": "4 - Average"
+				},
+				"textComment": "Musica , não é dificil, a distorção não ajudou muito !  "
+			}
+		}
+	},
+	"133": {
+		"age": "32",
+		"country": "Spain",
+		"gender": "MALE",
+		"mainGuitar": "Electric Guitar",
+		"readRhythm": "Not easily",
+		"readStandardNotation": "Not easily",
+		"readChords": "Somewhat easily",
+		"guitarLevel": 2,
+		"mainStyle": "Folk, Country",
+		"playsElectricGuitar": "Yes",
+		"playsClassicalGuitar": "Yes",
+		"playsFolkGuitar": "No",
+		"yearsDailyPractice": "4-5",
+		"dailyHoursPractice": "1",
+		"yearsMusicTheory": "0",
+		"yearsInstrumentTraining": "0",
+		"numberInstrumentsPlayed": "1",
+		"sampleRatings": {
+			"sample1": {
+				"Reference": {
+					"Playability": "5 - High",
+					"Consistency": "3 - Low",
+					"Interest": "5 - High",
+					"Usability": "3 - Low"
+				},
+				"RB": {
+					"Playability": "6 - Very High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"DL": {
+					"Playability": "6 - Very High",
+					"Consistency": "2 - Very Low",
+					"Interest": "3 - Low",
+					"Usability": "3 - Low"
+				},
+				"textComment": "I'm assuming that the riff should be able to be played in a loop, and examples 2 and 3 don't sound like they would be appropriate for repetition"
+			},
+			"sample2": {
+				"Reference": {
+					"Playability": "5 - High",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"RB": {
+					"Playability": "6 - Very High",
+					"Consistency": "6 - Very High",
+					"Interest": "4 - Average",
+					"Usability": "6 - Very High"
+				},
+				"DL": {
+					"Playability": "6 - Very High",
+					"Consistency": "3 - Low",
+					"Interest": "4 - Average",
+					"Usability": "3 - Low"
+				},
+				"textComment": ""
+			},
+			"sample3": {
+				"Reference": {
+					"Playability": "6 - Very High",
+					"Consistency": "1 - Extremely Low",
+					"Interest": "3 - Low",
+					"Usability": "2 - Very Low"
+				},
+				"RB": {
+					"Playability": "5 - High",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "3 - Low"
+				},
+				"DL": {
+					"Playability": "6 - Very High",
+					"Consistency": "1 - Extremely Low",
+					"Interest": "3 - Low",
+					"Usability": "2 - Very Low"
+				},
+				"textComment": ""
+			},
+			"sample4": {
+				"Reference": {
+					"Playability": "5 - High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "5 - High",
+					"Usability": "6 - Very High"
+				},
+				"RB": {
+					"Playability": "5 - High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "5 - High",
+					"Usability": "6 - Very High"
+				},
+				"DL": {
+					"Playability": "5 - High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "5 - High",
+					"Usability": "4 - Average"
+				},
+				"textComment": ""
+			},
+			"sample5": {
+				"Reference": {
+					"Playability": "6 - Very High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "2 - Very Low",
+					"Usability": "5 - High"
+				},
+				"RB": {
+					"Playability": "6 - Very High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "2 - Very Low",
+					"Usability": "5 - High"
+				},
+				"DL": {
+					"Playability": "6 - Very High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "2 - Very Low",
+					"Usability": "5 - High"
+				},
+				"textComment": "In this example, all the tablatures looked extremely similar"
+			}
+		}
+	},
+	"137": {
+		"age": "28",
+		"country": "United States of America",
+		"gender": "MALE",
+		"mainGuitar": "Electric Guitar",
+		"readRhythm": "Somewhat easily",
+		"readStandardNotation": "Not easily",
+		"readChords": "Easily",
+		"guitarLevel": 3,
+		"mainStyle": "Rock",
+		"playsElectricGuitar": "Yes",
+		"playsClassicalGuitar": "No",
+		"playsFolkGuitar": "Yes",
+		"yearsDailyPractice": "4-5",
+		"dailyHoursPractice": "2",
+		"yearsMusicTheory": "0.5",
+		"yearsInstrumentTraining": "1",
+		"numberInstrumentsPlayed": "1",
+		"sampleRatings": {
+			"sample1": {
+				"Reference": {
+					"Playability": "5 - High",
+					"Consistency": "6 - Very High",
+					"Interest": "5 - High",
+					"Usability": "6 - Very High"
+				},
+				"RB": {
+					"Playability": "4 - Average",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"DL": {
+					"Playability": "4 - Average",
+					"Consistency": "4 - Average",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"textComment": "The second example really stood out as the most coherent here. The first is quite confusing with the partial chords and dead notes. The third is OK, but features less seamless transitions."
+			},
+			"sample2": {
+				"Reference": {
+					"Playability": "4 - Average",
+					"Consistency": "4 - Average",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"RB": {
+					"Playability": "6 - Very High",
+					"Consistency": "6 - Very High",
+					"Interest": "5 - High",
+					"Usability": "6 - Very High"
+				},
+				"DL": {
+					"Playability": "5 - High",
+					"Consistency": "6 - Very High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"textComment": "The third example is actually the most interesting, but it doesn't follow the prompt as well."
+			},
+			"sample3": {
+				"Reference": {
+					"Playability": "4 - Average",
+					"Consistency": "2 - Very Low",
+					"Interest": "2 - Very Low",
+					"Usability": "4 - Average"
+				},
+				"RB": {
+					"Playability": "6 - Very High",
+					"Consistency": "4 - Average",
+					"Interest": "3 - Low",
+					"Usability": "4 - Average"
+				},
+				"DL": {
+					"Playability": "6 - Very High",
+					"Consistency": "2 - Very Low",
+					"Interest": "2 - Very Low",
+					"Usability": "5 - High"
+				},
+				"textComment": ""
+			},
+			"sample4": {
+				"Reference": {
+					"Playability": "5 - High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "5 - High",
+					"Usability": "7 - Extremely High"
+				},
+				"RB": {
+					"Playability": "5 - High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "5 - High",
+					"Usability": "7 - Extremely High"
+				},
+				"DL": {
+					"Playability": "4 - Average",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "6 - Very High"
+				},
+				"textComment": "Two of the examples continue with chords after a simple monophonic passage, which doesn't seem to fit well. The second has a reasonable fingering of DaddF#, but it might be harder to play for beginners. The final example is the most reasonable, but it is relatively bland."
+			},
+			"sample5": {
+				"Reference": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "6 - Very High",
+					"Interest": "3 - Low",
+					"Usability": "6 - Very High"
+				},
+				"RB": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "5 - High",
+					"Interest": "3 - Low",
+					"Usability": "6 - Very High"
+				},
+				"DL": {
+					"Playability": "5 - High",
+					"Consistency": "4 - Average",
+					"Interest": "3 - Low",
+					"Usability": "5 - High"
+				},
+				"textComment": "There were only subtle differences between these examples. In particular, some of the strokes had fewer notes or dead notes."
+			}
+		}
+	},
+	"139": {
+		"age": "30",
+		"country": "Greece",
+		"gender": "MALE",
+		"mainGuitar": "Classical Guitar (Nylon strings)",
+		"readRhythm": "Easily",
+		"readStandardNotation": "Easily",
+		"readChords": "Easily",
+		"guitarLevel": 5,
+		"mainStyle": "Classical Music",
+		"playsElectricGuitar": "Yes",
+		"playsClassicalGuitar": "Yes",
+		"playsFolkGuitar": "No",
+		"yearsDailyPractice": "10 or more",
+		"dailyHoursPractice": "5 or more",
+		"yearsMusicTheory": "7 or more",
+		"yearsInstrumentTraining": "10 or more",
+		"numberInstrumentsPlayed": "4",
+		"sampleRatings": {
+			"sample1": {
+				"Reference": {
+					"Playability": "6 - Very High",
+					"Consistency": "6 - Very High",
+					"Interest": "4 - Average",
+					"Usability": "7 - Extremely High"
+				},
+				"RB": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "2 - Very Low",
+					"Usability": "7 - Extremely High"
+				},
+				"DL": {
+					"Playability": "5 - High",
+					"Consistency": "2 - Very Low",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"textComment": ""
+			},
+			"sample2": {
+				"Reference": {
+					"Playability": "5 - High",
+					"Consistency": "4 - Average",
+					"Interest": "6 - Very High",
+					"Usability": "7 - Extremely High"
+				},
+				"RB": {
+					"Playability": "6 - Very High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "4 - Average",
+					"Usability": "7 - Extremely High"
+				},
+				"DL": {
+					"Playability": "6 - Very High",
+					"Consistency": "6 - Very High",
+					"Interest": "4 - Average",
+					"Usability": "7 - Extremely High"
+				},
+				"textComment": ""
+			},
+			"sample3": {
+				"Reference": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "1 - Extremely Low",
+					"Interest": "4 - Average",
+					"Usability": "7 - Extremely High"
+				},
+				"RB": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "5 - High",
+					"Usability": "7 - Extremely High"
+				},
+				"DL": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "1 - Extremely Low",
+					"Interest": "4 - Average",
+					"Usability": "6 - Very High"
+				},
+				"textComment": ""
+			},
+			"sample4": {
+				"Reference": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "2 - Very Low",
+					"Usability": "7 - Extremely High"
+				},
+				"RB": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "7 - Extremely High",
+					"Usability": "7 - Extremely High"
+				},
+				"DL": {
+					"Playability": "2 - Very Low",
+					"Consistency": "2 - Very Low",
+					"Interest": "2 - Very Low",
+					"Usability": "2 - Very Low"
+				},
+				"textComment": ""
+			},
+			"sample5": {
+				"Reference": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "4 - Average",
+					"Usability": "7 - Extremely High"
+				},
+				"RB": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "4 - Average",
+					"Usability": "7 - Extremely High"
+				},
+				"DL": {
+					"Playability": "5 - High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "4 - Average",
+					"Usability": "5 - High"
+				},
+				"textComment": ""
+			}
+		}
+	},
+	"143": {
+		"age": "55",
+		"country": "France",
+		"gender": "",
+		"mainGuitar": "Electric Guitar",
+		"readRhythm": "Easily",
+		"readStandardNotation": "Somewhat easily",
+		"readChords": "Easily",
+		"guitarLevel": 4,
+		"mainStyle": "Rock",
+		"playsElectricGuitar": "Yes",
+		"playsClassicalGuitar": "No",
+		"playsFolkGuitar": "Yes",
+		"yearsDailyPractice": "10 or more",
+		"dailyHoursPractice": "5 or more",
+		"yearsMusicTheory": "4-6",
+		"yearsInstrumentTraining": "6-9",
+		"numberInstrumentsPlayed": "3",
+		"sampleRatings": {
+			"sample1": {
+				"Reference": {
+					"Playability": "4 - Average",
+					"Consistency": "4 - Average",
+					"Interest": "3 - Low",
+					"Usability": "4 - Average"
+				},
+				"RB": {
+					"Playability": "4 - Average",
+					"Consistency": "4 - Average",
+					"Interest": "3 - Low",
+					"Usability": "4 - Average"
+				},
+				"DL": {
+					"Playability": "4 - Average",
+					"Consistency": "4 - Average",
+					"Interest": "3 - Low",
+					"Usability": "4 - Average"
+				},
+				"textComment": ""
+			},
+			"sample2": {
+				"Reference": {
+					"Playability": "3 - Low",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "3 - Low"
+				},
+				"RB": {
+					"Playability": "3 - Low",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "3 - Low"
+				},
+				"DL": {
+					"Playability": "3 - Low",
+					"Consistency": "4 - Average",
+					"Interest": "2 - Very Low",
+					"Usability": "3 - Low"
+				},
+				"textComment": ""
+			},
+			"sample3": {
+				"Reference": {
+					"Playability": "5 - High",
+					"Consistency": "5 - High",
+					"Interest": "4 - Average",
+					"Usability": "6 - Very High"
+				},
+				"RB": {
+					"Playability": "3 - Low",
+					"Consistency": "3 - Low",
+					"Interest": "4 - Average",
+					"Usability": "2 - Very Low"
+				},
+				"DL": {
+					"Playability": "4 - Average",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "5 - High"
+				},
+				"textComment": ""
+			},
+			"sample4": {
+				"Reference": {
+					"Playability": "4 - Average",
+					"Consistency": "4 - Average",
+					"Interest": "3 - Low",
+					"Usability": "4 - Average"
+				},
+				"RB": {
+					"Playability": "4 - Average",
+					"Consistency": "3 - Low",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"DL": {
+					"Playability": "4 - Average",
+					"Consistency": "3 - Low",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"textComment": ""
+			},
+			"sample5": {
+				"Reference": {
+					"Playability": "5 - High",
+					"Consistency": "4 - Average",
+					"Interest": "5 - High",
+					"Usability": "4 - Average"
+				},
+				"RB": {
+					"Playability": "4 - Average",
+					"Consistency": "5 - High",
+					"Interest": "4 - Average",
+					"Usability": "5 - High"
+				},
+				"DL": {
+					"Playability": "4 - Average",
+					"Consistency": "5 - High",
+					"Interest": "4 - Average",
+					"Usability": "5 - High"
+				},
+				"textComment": ""
+			}
+		}
+	},
+	"151": {
+		"age": "44",
+		"country": "Canada",
+		"gender": "MALE",
+		"mainGuitar": "Electric Guitar",
+		"readRhythm": "Easily",
+		"readStandardNotation": "Easily",
+		"readChords": "Easily",
+		"guitarLevel": 3,
+		"mainStyle": "Pop",
+		"playsElectricGuitar": "Yes",
+		"playsClassicalGuitar": "No",
+		"playsFolkGuitar": "Yes",
+		"yearsDailyPractice": null,
+		"dailyHoursPractice": null,
+		"yearsMusicTheory": null,
+		"yearsInstrumentTraining": null,
+		"numberInstrumentsPlayed": null,
+		"sampleRatings": {
+			"sample1": {
+				"Reference": {
+					"Playability": "5 - High",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"RB": {
+					"Playability": "3 - Low",
+					"Consistency": "3 - Low",
+					"Interest": "2 - Very Low",
+					"Usability": "2 - Very Low"
+				},
+				"DL": {
+					"Playability": "6 - Very High",
+					"Consistency": "5 - High",
+					"Interest": "6 - Very High",
+					"Usability": "5 - High"
+				},
+				"textComment": ""
+			},
+			"sample2": {
+				"Reference": {
+					"Playability": "6 - Very High",
+					"Consistency": "6 - Very High",
+					"Interest": "6 - Very High",
+					"Usability": "6 - Very High"
+				},
+				"RB": {
+					"Playability": "5 - High",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"DL": {
+					"Playability": "6 - Very High",
+					"Consistency": "3 - Low",
+					"Interest": "3 - Low",
+					"Usability": "5 - High"
+				},
+				"textComment": ""
+			},
+			"sample3": {
+				"Reference": {
+					"Playability": "4 - Average",
+					"Consistency": "4 - Average",
+					"Interest": "3 - Low",
+					"Usability": "4 - Average"
+				},
+				"RB": {
+					"Playability": "3 - Low",
+					"Consistency": "4 - Average",
+					"Interest": "2 - Very Low",
+					"Usability": "4 - Average"
+				},
+				"DL": {
+					"Playability": "5 - High",
+					"Consistency": "5 - High",
+					"Interest": "4 - Average",
+					"Usability": "5 - High"
+				},
+				"textComment": ""
+			},
+			"sample4": {
+				"Reference": {
+					"Playability": "6 - Very High",
+					"Consistency": "5 - High",
+					"Interest": "4 - Average",
+					"Usability": "5 - High"
+				},
+				"RB": {
+					"Playability": "5 - High",
+					"Consistency": "6 - Very High",
+					"Interest": "3 - Low",
+					"Usability": "4 - Average"
+				},
+				"DL": {
+					"Playability": "2 - Very Low",
+					"Consistency": "4 - Average",
+					"Interest": "3 - Low",
+					"Usability": "2 - Very Low"
+				},
+				"textComment": ""
+			},
+			"sample5": {
+				"Reference": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "5 - High",
+					"Interest": "4 - Average",
+					"Usability": "5 - High"
+				},
+				"RB": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "4 - Average",
+					"Interest": "2 - Very Low",
+					"Usability": "3 - Low"
+				},
+				"DL": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "5 - High",
+					"Interest": "2 - Very Low",
+					"Usability": "3 - Low"
+				},
+				"textComment": ""
+			}
+		}
+	},
+	"155": {
+		"age": "49",
+		"country": "Sweden",
+		"gender": "MALE",
+		"mainGuitar": "Electric Guitar",
+		"readRhythm": "Easily",
+		"readStandardNotation": "Easily",
+		"readChords": "Easily",
+		"guitarLevel": 5,
+		"mainStyle": "Jazz",
+		"playsElectricGuitar": "Yes",
+		"playsClassicalGuitar": "Yes",
+		"playsFolkGuitar": "No",
+		"yearsDailyPractice": "10 or more",
+		"dailyHoursPractice": "5 or more",
+		"yearsMusicTheory": "7 or more",
+		"yearsInstrumentTraining": "10 or more",
+		"numberInstrumentsPlayed": "4",
+		"sampleRatings": {
+			"sample1": {
+				"Reference": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "7 - Extremely High",
+					"Usability": "4 - Average"
+				},
+				"RB": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "7 - Extremely High",
+					"Usability": "3 - Low"
+				},
+				"DL": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "7 - Extremely High",
+					"Usability": "4 - Average"
+				},
+				"textComment": ""
+			},
+			"sample2": {
+				"Reference": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "7 - Extremely High",
+					"Usability": "7 - Extremely High"
+				},
+				"RB": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "7 - Extremely High",
+					"Usability": "7 - Extremely High"
+				},
+				"DL": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "7 - Extremely High",
+					"Usability": "4 - Average"
+				},
+				"textComment": ""
+			},
+			"sample3": {
+				"Reference": {
+					"Playability": "5 - High",
+					"Consistency": "6 - Very High",
+					"Interest": "7 - Extremely High",
+					"Usability": "4 - Average"
+				},
+				"RB": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "7 - Extremely High",
+					"Usability": "3 - Low"
+				},
+				"DL": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "7 - Extremely High",
+					"Usability": "1 - Extremely Low"
+				},
+				"textComment": "Playing the X will be a bit tricky.  But since they maight not be played at all according to the diagrams i don´t know. "
+			},
+			"sample4": {
+				"Reference": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "7 - Extremely High",
+					"Usability": "5 - High"
+				},
+				"RB": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "7 - Extremely High",
+					"Usability": "5 - High"
+				},
+				"DL": {
+					"Playability": "4 - Average",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "3 - Low"
+				},
+				"textComment": ""
+			},
+			"sample5": {
+				"Reference": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "7 - Extremely High",
+					"Usability": "4 - Average"
+				},
+				"RB": {
+					"Playability": "1 - Extremely Low",
+					"Consistency": "1 - Extremely Low",
+					"Interest": "1 - Extremely Low",
+					"Usability": "1 - Extremely Low"
+				},
+				"DL": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "7 - Extremely High",
+					"Usability": "4 - Average"
+				},
+				"textComment": "Bm and F# will be tricky without a barré chord :-))"
+			}
+		}
+	},
+	"159": {
+		"age": "50",
+		"country": "Russian Federation",
+		"gender": "FEMALE",
+		"mainGuitar": "Electric Guitar",
+		"readRhythm": "Easily",
+		"readStandardNotation": "Easily",
+		"readChords": "Easily",
+		"guitarLevel": 5,
+		"mainStyle": "Blues, Soul",
+		"playsElectricGuitar": "Yes",
+		"playsClassicalGuitar": "Yes",
+		"playsFolkGuitar": "Yes",
+		"yearsDailyPractice": "10 or more",
+		"dailyHoursPractice": "5 or more",
+		"yearsMusicTheory": "4-6",
+		"yearsInstrumentTraining": "3-5",
+		"numberInstrumentsPlayed": "6 or more",
+		"sampleRatings": {
+			"sample1": {
+				"Reference": {
+					"Playability": "6 - Very High",
+					"Consistency": "6 - Very High",
+					"Interest": "6 - Very High",
+					"Usability": "5 - High"
+				},
+				"RB": {
+					"Playability": "4 - Average",
+					"Consistency": "6 - Very High",
+					"Interest": "5 - High",
+					"Usability": "6 - Very High"
+				},
+				"DL": {
+					"Playability": "6 - Very High",
+					"Consistency": "3 - Low",
+					"Interest": "3 - Low",
+					"Usability": "3 - Low"
+				},
+				"textComment": ""
+			},
+			"sample2": {
+				"Reference": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "3 - Low",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"RB": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "4 - Average",
+					"Usability": "6 - Very High"
+				},
+				"DL": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "5 - High",
+					"Interest": "4 - Average",
+					"Usability": "5 - High"
+				},
+				"textComment": "I think, chord strumming should be presented in slash rhythmic notation. No need to show every note explicitly. It looks much cleaner, easier to read and is a common practice with big bands and orchestras."
+			},
+			"sample3": {
+				"Reference": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"RB": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "6 - Very High",
+					"Interest": "3 - Low",
+					"Usability": "3 - Low"
+				},
+				"DL": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "2 - Very Low",
+					"Interest": "2 - Very Low",
+					"Usability": "3 - Low"
+				},
+				"textComment": "Most guitarists would use movable chord shapes with typical fingerings instead. These tabs are misleading for novice players. "
+			},
+			"sample4": {
+				"Reference": {
+					"Playability": "2 - Very Low",
+					"Consistency": "6 - Very High",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"RB": {
+					"Playability": "2 - Very Low",
+					"Consistency": "6 - Very High",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"DL": {
+					"Playability": "3 - Low",
+					"Consistency": "7 - Extremely High",
+					"Interest": "4 - Average",
+					"Usability": "3 - Low"
+				},
+				"textComment": ""
+			},
+			"sample5": {
+				"Reference": {
+					"Playability": "5 - High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"RB": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"DL": {
+					"Playability": "6 - Very High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"textComment": "Notation must be created in the proper key, with accidentals only where they are needed. In this case, the notation is difficult to read because of extensive use of accidentals instead of regular key signature. Once again, I'd rather see slash rhythmic notation in tabs."
+			}
+		}
+	},
+	"166": {
+		"age": "27",
+		"country": "France",
+		"gender": "FEMALE",
+		"mainGuitar": "Classical Guitar (Nylon strings)",
+		"readRhythm": "Easily",
+		"readStandardNotation": "Somewhat easily",
+		"readChords": "Easily",
+		"guitarLevel": 4,
+		"mainStyle": "Rock",
+		"playsElectricGuitar": "Yes",
+		"playsClassicalGuitar": "Yes",
+		"playsFolkGuitar": "Yes",
+		"yearsDailyPractice": "10 or more",
+		"dailyHoursPractice": "2",
+		"yearsMusicTheory": "3",
+		"yearsInstrumentTraining": "6-9",
+		"numberInstrumentsPlayed": "3",
+		"sampleRatings": {
+			"sample1": {
+				"Reference": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "6 - Very High",
+					"Interest": "5 - High",
+					"Usability": "7 - Extremely High"
+				},
+				"RB": {
+					"Playability": "6 - Very High",
+					"Consistency": "6 - Very High",
+					"Interest": "6 - Very High",
+					"Usability": "6 - Very High"
+				},
+				"DL": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "6 - Very High",
+					"Interest": "6 - Very High",
+					"Usability": "6 - Very High"
+				},
+				"textComment": ""
+			},
+			"sample2": {
+				"Reference": {
+					"Playability": "5 - High",
+					"Consistency": "6 - Very High",
+					"Interest": "5 - High",
+					"Usability": "6 - Very High"
+				},
+				"RB": {
+					"Playability": "4 - Average",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"DL": {
+					"Playability": "6 - Very High",
+					"Consistency": "6 - Very High",
+					"Interest": "5 - High",
+					"Usability": "6 - Very High"
+				},
+				"textComment": ""
+			},
+			"sample3": {
+				"Reference": {
+					"Playability": "6 - Very High",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"RB": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "6 - Very High",
+					"Interest": "5 - High",
+					"Usability": "7 - Extremely High"
+				},
+				"DL": {
+					"Playability": "5 - High",
+					"Consistency": "4 - Average",
+					"Interest": "5 - High",
+					"Usability": "7 - Extremely High"
+				},
+				"textComment": ""
+			},
+			"sample4": {
+				"Reference": {
+					"Playability": "6 - Very High",
+					"Consistency": "5 - High",
+					"Interest": "6 - Very High",
+					"Usability": "7 - Extremely High"
+				},
+				"RB": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "6 - Very High",
+					"Interest": "6 - Very High",
+					"Usability": "7 - Extremely High"
+				},
+				"DL": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "6 - Very High",
+					"Interest": "6 - Very High",
+					"Usability": "7 - Extremely High"
+				},
+				"textComment": ""
+			},
+			"sample5": {
+				"Reference": {
+					"Playability": "6 - Very High",
+					"Consistency": "5 - High",
+					"Interest": "4 - Average",
+					"Usability": "7 - Extremely High"
+				},
+				"RB": {
+					"Playability": "6 - Very High",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "7 - Extremely High"
+				},
+				"DL": {
+					"Playability": "6 - Very High",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "7 - Extremely High"
+				},
+				"textComment": ""
+			}
+		}
+	},
+	"169": {
+		"age": "27",
+		"country": "France",
+		"gender": "MALE",
+		"mainGuitar": "Electric Guitar",
+		"readRhythm": "Easily",
+		"readStandardNotation": "Easily",
+		"readChords": "Easily",
+		"guitarLevel": 3,
+		"mainStyle": "Rock",
+		"playsElectricGuitar": "Yes",
+		"playsClassicalGuitar": "Yes",
+		"playsFolkGuitar": "Yes",
+		"yearsDailyPractice": "10 or more",
+		"dailyHoursPractice": "1",
+		"yearsMusicTheory": "7 or more",
+		"yearsInstrumentTraining": "10 or more",
+		"numberInstrumentsPlayed": "4",
+		"sampleRatings": {
+			"sample1": {
+				"Reference": {
+					"Playability": "2 - Very Low",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "7 - Extremely High"
+				},
+				"RB": {
+					"Playability": "4 - Average",
+					"Consistency": "6 - Very High",
+					"Interest": "4 - Average",
+					"Usability": "7 - Extremely High"
+				},
+				"DL": {
+					"Playability": "2 - Very Low",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "7 - Extremely High"
+				},
+				"textComment": ""
+			},
+			"sample2": {
+				"Reference": {
+					"Playability": "4 - Average",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "7 - Extremely High"
+				},
+				"RB": {
+					"Playability": "5 - High",
+					"Consistency": "5 - High",
+					"Interest": "4 - Average",
+					"Usability": "7 - Extremely High"
+				},
+				"DL": {
+					"Playability": "3 - Low",
+					"Consistency": "4 - Average",
+					"Interest": "3 - Low",
+					"Usability": "7 - Extremely High"
+				},
+				"textComment": ""
+			},
+			"sample3": {
+				"Reference": {
+					"Playability": "5 - High",
+					"Consistency": "2 - Very Low",
+					"Interest": "2 - Very Low",
+					"Usability": "7 - Extremely High"
+				},
+				"RB": {
+					"Playability": "6 - Very High",
+					"Consistency": "2 - Very Low",
+					"Interest": "2 - Very Low",
+					"Usability": "7 - Extremely High"
+				},
+				"DL": {
+					"Playability": "5 - High",
+					"Consistency": "2 - Very Low",
+					"Interest": "2 - Very Low",
+					"Usability": "7 - Extremely High"
+				},
+				"textComment": ""
+			},
+			"sample4": {
+				"Reference": {
+					"Playability": "3 - Low",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "7 - Extremely High"
+				},
+				"RB": {
+					"Playability": "3 - Low",
+					"Consistency": "3 - Low",
+					"Interest": "3 - Low",
+					"Usability": "7 - Extremely High"
+				},
+				"DL": {
+					"Playability": "4 - Average",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "7 - Extremely High"
+				},
+				"textComment": ""
+			},
+			"sample5": {
+				"Reference": {
+					"Playability": "5 - High",
+					"Consistency": "5 - High",
+					"Interest": "4 - Average",
+					"Usability": "7 - Extremely High"
+				},
+				"RB": {
+					"Playability": "5 - High",
+					"Consistency": "5 - High",
+					"Interest": "4 - Average",
+					"Usability": "7 - Extremely High"
+				},
+				"DL": {
+					"Playability": "5 - High",
+					"Consistency": "3 - Low",
+					"Interest": "4 - Average",
+					"Usability": "7 - Extremely High"
+				},
+				"textComment": ""
+			}
+		}
+	},
+	"174": {
+		"age": "57",
+		"country": "Belgium",
+		"gender": "",
+		"mainGuitar": "Electric Guitar",
+		"readRhythm": "Somewhat easily",
+		"readStandardNotation": "Somewhat easily",
+		"readChords": "Somewhat easily",
+		"guitarLevel": 3,
+		"mainStyle": "Rock",
+		"playsElectricGuitar": "Yes",
+		"playsClassicalGuitar": "No",
+		"playsFolkGuitar": "Yes",
+		"yearsDailyPractice": "3",
+		"dailyHoursPractice": "1.5",
+		"yearsMusicTheory": "0",
+		"yearsInstrumentTraining": "2",
+		"numberInstrumentsPlayed": "2",
+		"sampleRatings": {
+			"sample1": {
+				"Reference": {
+					"Playability": "3 - Low",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "4 - Average"
+				},
+				"RB": {
+					"Playability": "3 - Low",
+					"Consistency": "5 - High",
+					"Interest": "4 - Average",
+					"Usability": "3 - Low"
+				},
+				"DL": {
+					"Playability": "3 - Low",
+					"Consistency": "5 - High",
+					"Interest": "3 - Low",
+					"Usability": "3 - Low"
+				},
+				"textComment": ""
+			},
+			"sample2": {
+				"Reference": {
+					"Playability": "4 - Average",
+					"Consistency": "4 - Average",
+					"Interest": "3 - Low",
+					"Usability": "3 - Low"
+				},
+				"RB": {
+					"Playability": "4 - Average",
+					"Consistency": "4 - Average",
+					"Interest": "3 - Low",
+					"Usability": "3 - Low"
+				},
+				"DL": {
+					"Playability": "4 - Average",
+					"Consistency": "4 - Average",
+					"Interest": "3 - Low",
+					"Usability": "3 - Low"
+				},
+				"textComment": ""
+			},
+			"sample3": {
+				"Reference": {
+					"Playability": "3 - Low",
+					"Consistency": "6 - Very High",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"RB": {
+					"Playability": "6 - Very High",
+					"Consistency": "6 - Very High",
+					"Interest": "3 - Low",
+					"Usability": "3 - Low"
+				},
+				"DL": {
+					"Playability": "4 - Average",
+					"Consistency": "6 - Very High",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"textComment": ""
+			},
+			"sample4": {
+				"Reference": {
+					"Playability": "5 - High",
+					"Consistency": "3 - Low",
+					"Interest": "3 - Low",
+					"Usability": "3 - Low"
+				},
+				"RB": {
+					"Playability": "5 - High",
+					"Consistency": "3 - Low",
+					"Interest": "3 - Low",
+					"Usability": "3 - Low"
+				},
+				"DL": {
+					"Playability": "4 - Average",
+					"Consistency": "3 - Low",
+					"Interest": "3 - Low",
+					"Usability": "3 - Low"
+				},
+				"textComment": ""
+			},
+			"sample5": {
+				"Reference": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "6 - Very High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"RB": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "6 - Very High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"DL": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "6 - Very High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"textComment": ""
+			}
+		}
+	},
+	"176": {
+		"age": "27",
+		"country": "France",
+		"gender": "MALE",
+		"mainGuitar": "Classical Guitar (Nylon strings)",
+		"readRhythm": "Easily",
+		"readStandardNotation": "Somewhat easily",
+		"readChords": "Easily",
+		"guitarLevel": 2,
+		"mainStyle": "Blues, Soul",
+		"playsElectricGuitar": "No",
+		"playsClassicalGuitar": "Yes",
+		"playsFolkGuitar": "No",
+		"yearsDailyPractice": "3",
+		"dailyHoursPractice": "0.5",
+		"yearsMusicTheory": "4-6",
+		"yearsInstrumentTraining": "6-9",
+		"numberInstrumentsPlayed": "1",
+		"sampleRatings": {
+			"sample1": {
+				"Reference": {
+					"Playability": "4 - Average",
+					"Consistency": "5 - High",
+					"Interest": "6 - Very High",
+					"Usability": "7 - Extremely High"
+				},
+				"RB": {
+					"Playability": "5 - High",
+					"Consistency": "5 - High",
+					"Interest": "4 - Average",
+					"Usability": "7 - Extremely High"
+				},
+				"DL": {
+					"Playability": "4 - Average",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "7 - Extremely High"
+				},
+				"textComment": ""
+			},
+			"sample2": {
+				"Reference": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "5 - High",
+					"Usability": "6 - Very High"
+				},
+				"RB": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "5 - High",
+					"Usability": "6 - Very High"
+				},
+				"DL": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "6 - Very High",
+					"Interest": "6 - Very High",
+					"Usability": "6 - Very High"
+				},
+				"textComment": ""
+			},
+			"sample3": {
+				"Reference": {
+					"Playability": "3 - Low",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "7 - Extremely High"
+				},
+				"RB": {
+					"Playability": "3 - Low",
+					"Consistency": "3 - Low",
+					"Interest": "3 - Low",
+					"Usability": "7 - Extremely High"
+				},
+				"DL": {
+					"Playability": "3 - Low",
+					"Consistency": "1 - Extremely Low",
+					"Interest": "3 - Low",
+					"Usability": "7 - Extremely High"
+				},
+				"textComment": ""
+			},
+			"sample4": {
+				"Reference": {
+					"Playability": "5 - High",
+					"Consistency": "5 - High",
+					"Interest": "4 - Average",
+					"Usability": "6 - Very High"
+				},
+				"RB": {
+					"Playability": "4 - Average",
+					"Consistency": "6 - Very High",
+					"Interest": "5 - High",
+					"Usability": "6 - Very High"
+				},
+				"DL": {
+					"Playability": "6 - Very High",
+					"Consistency": "6 - Very High",
+					"Interest": "5 - High",
+					"Usability": "6 - Very High"
+				},
+				"textComment": ""
+			},
+			"sample5": {
+				"Reference": {
+					"Playability": "5 - High",
+					"Consistency": "5 - High",
+					"Interest": "4 - Average",
+					"Usability": "7 - Extremely High"
+				},
+				"RB": {
+					"Playability": "5 - High",
+					"Consistency": "6 - Very High",
+					"Interest": "5 - High",
+					"Usability": "6 - Very High"
+				},
+				"DL": {
+					"Playability": "5 - High",
+					"Consistency": "6 - Very High",
+					"Interest": "4 - Average",
+					"Usability": "6 - Very High"
+				},
+				"textComment": ""
+			}
+		}
+	},
+	"178": {
+		"age": "28",
+		"country": "United States of America",
+		"gender": "FEMALE",
+		"mainGuitar": "Classical Guitar (Nylon strings)",
+		"readRhythm": "Easily",
+		"readStandardNotation": "Easily",
+		"readChords": "Easily",
+		"guitarLevel": 4,
+		"mainStyle": "Classical Music",
+		"playsElectricGuitar": "Yes",
+		"playsClassicalGuitar": "Yes",
+		"playsFolkGuitar": "Yes",
+		"yearsDailyPractice": "10 or more",
+		"dailyHoursPractice": "1.5",
+		"yearsMusicTheory": "4-6",
+		"yearsInstrumentTraining": "10 or more",
+		"numberInstrumentsPlayed": "4",
+		"sampleRatings": {
+			"sample1": {
+				"Reference": {
+					"Playability": "5 - High",
+					"Consistency": "5 - High",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"RB": {
+					"Playability": "3 - Low",
+					"Consistency": "6 - Very High",
+					"Interest": "2 - Very Low",
+					"Usability": "4 - Average"
+				},
+				"DL": {
+					"Playability": "4 - Average",
+					"Consistency": "2 - Very Low",
+					"Interest": "2 - Very Low",
+					"Usability": "2 - Very Low"
+				},
+				"textComment": ""
+			},
+			"sample2": {
+				"Reference": {
+					"Playability": "4 - Average",
+					"Consistency": "4 - Average",
+					"Interest": "5 - High",
+					"Usability": "4 - Average"
+				},
+				"RB": {
+					"Playability": "3 - Low",
+					"Consistency": "6 - Very High",
+					"Interest": "2 - Very Low",
+					"Usability": "2 - Very Low"
+				},
+				"DL": {
+					"Playability": "4 - Average",
+					"Consistency": "3 - Low",
+					"Interest": "3 - Low",
+					"Usability": "3 - Low"
+				},
+				"textComment": "playability I mainly judged by amount of rapid string changes, and also reduced the score for tabs that asked for a muted string between sounded strings. Consistency rating I based on how similar the continuation was to the first measure in rhythmic pattern or melodic motion. However more consistent examples tended to score lower on musical interest. "
+			},
+			"sample3": {
+				"Reference": {
+					"Playability": "5 - High",
+					"Consistency": "4 - Average",
+					"Interest": "3 - Low",
+					"Usability": "3 - Low"
+				},
+				"RB": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "5 - High",
+					"Interest": "2 - Very Low",
+					"Usability": "2 - Very Low"
+				},
+				"DL": {
+					"Playability": "6 - Very High",
+					"Consistency": "2 - Very Low",
+					"Interest": "2 - Very Low",
+					"Usability": "2 - Very Low"
+				},
+				"textComment": "the original measure wasn't interesting here so it didn't have much hope; the generated muted strings were very weird here"
+			},
+			"sample4": {
+				"Reference": {
+					"Playability": "3 - Low",
+					"Consistency": "4 - Average",
+					"Interest": "2 - Very Low",
+					"Usability": "2 - Very Low"
+				},
+				"RB": {
+					"Playability": "3 - Low",
+					"Consistency": "4 - Average",
+					"Interest": "2 - Very Low",
+					"Usability": "2 - Very Low"
+				},
+				"DL": {
+					"Playability": "2 - Very Low",
+					"Consistency": "5 - High",
+					"Interest": "2 - Very Low",
+					"Usability": "2 - Very Low"
+				},
+				"textComment": "up/down stroke markers were inconsistent, again weirdly placed dampened strings "
+			},
+			"sample5": {
+				"Reference": {
+					"Playability": "6 - Very High",
+					"Consistency": "4 - Average",
+					"Interest": "3 - Low",
+					"Usability": "3 - Low"
+				},
+				"RB": {
+					"Playability": "6 - Very High",
+					"Consistency": "5 - High",
+					"Interest": "2 - Very Low",
+					"Usability": "2 - Very Low"
+				},
+				"DL": {
+					"Playability": "6 - Very High",
+					"Consistency": "5 - High",
+					"Interest": "3 - Low",
+					"Usability": "2 - Very Low"
+				},
+				"textComment": ""
+			}
+		}
+	},
+	"188": {
+		"age": "51",
+		"country": "France",
+		"gender": "",
+		"mainGuitar": "Folk Guitar (Metal strings)",
+		"readRhythm": "Somewhat easily",
+		"readStandardNotation": "Somewhat easily",
+		"readChords": "Easily",
+		"guitarLevel": 3,
+		"mainStyle": "Rock",
+		"playsElectricGuitar": "Yes",
+		"playsClassicalGuitar": "No",
+		"playsFolkGuitar": "Yes",
+		"yearsDailyPractice": "10 or more",
+		"dailyHoursPractice": "1",
+		"yearsMusicTheory": "0.5",
+		"yearsInstrumentTraining": "0.5",
+		"numberInstrumentsPlayed": "3",
+		"sampleRatings": {
+			"sample1": {
+				"Reference": {
+					"Playability": "4 - Average",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"RB": {
+					"Playability": "4 - Average",
+					"Consistency": "5 - High",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"DL": {
+					"Playability": "5 - High",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"textComment": "-"
+			},
+			"sample2": {
+				"Reference": {
+					"Playability": "4 - Average",
+					"Consistency": "6 - Very High",
+					"Interest": "6 - Very High",
+					"Usability": "6 - Very High"
+				},
+				"RB": {
+					"Playability": "4 - Average",
+					"Consistency": "5 - High",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"DL": {
+					"Playability": "5 - High",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"textComment": "la 3ème sonne mieux. Le doigté est moins simple mais plus jouable que le 1er exemple je trouve."
+			},
+			"sample3": {
+				"Reference": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"RB": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "6 - Very High",
+					"Interest": "6 - Very High",
+					"Usability": "6 - Very High"
+				},
+				"DL": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"textComment": "Surtout le doigté car étant une personne ne jouant pas au doigt mais exclusivement au médiator, il est plus difficile d'avoir des \"sauts\" de cordes (c'est à dire une corde non joué au milieu des autres). notation basée également sur le ressenti auditif."
+			},
+			"sample4": {
+				"Reference": {
+					"Playability": "3 - Low",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"RB": {
+					"Playability": "3 - Low",
+					"Consistency": "5 - High",
+					"Interest": "4 - Average",
+					"Usability": "3 - Low"
+				},
+				"DL": {
+					"Playability": "5 - High",
+					"Consistency": "5 - High",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"textComment": "doigté + ressenti auditif."
+			},
+			"sample5": {
+				"Reference": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"RB": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"DL": {
+					"Playability": "6 - Very High",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"textComment": "accords barrés basiques, pas de sauts de corde, pas de gros écart de doigté"
+			}
+		}
+	},
+	"191": {
+		"age": "22",
+		"country": "France",
+		"gender": "",
+		"mainGuitar": "Classical Guitar (Nylon strings)",
+		"readRhythm": "Somewhat easily",
+		"readStandardNotation": "Not easily",
+		"readChords": "Somewhat easily",
+		"guitarLevel": 3,
+		"mainStyle": "Folk, Country",
+		"playsElectricGuitar": "Yes",
+		"playsClassicalGuitar": "Yes",
+		"playsFolkGuitar": "No",
+		"yearsDailyPractice": "3",
+		"dailyHoursPractice": "1.5",
+		"yearsMusicTheory": "0.5",
+		"yearsInstrumentTraining": "1",
+		"numberInstrumentsPlayed": "1",
+		"sampleRatings": {
+			"sample1": {
+				"Reference": {
+					"Playability": "5 - High",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "6 - Very High"
+				},
+				"RB": {
+					"Playability": "6 - Very High",
+					"Consistency": "6 - Very High",
+					"Interest": "5 - High",
+					"Usability": "6 - Very High"
+				},
+				"DL": {
+					"Playability": "4 - Average",
+					"Consistency": "4 - Average",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"textComment": "J'ai joué moi même les partitions pour évaluer mon ressenti "
+			},
+			"sample2": {
+				"Reference": {
+					"Playability": "5 - High",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"RB": {
+					"Playability": "4 - Average",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "4 - Average"
+				},
+				"DL": {
+					"Playability": "6 - Very High",
+					"Consistency": "4 - Average",
+					"Interest": "3 - Low",
+					"Usability": "5 - High"
+				},
+				"textComment": ""
+			},
+			"sample3": {
+				"Reference": {
+					"Playability": "6 - Very High",
+					"Consistency": "5 - High",
+					"Interest": "4 - Average",
+					"Usability": "5 - High"
+				},
+				"RB": {
+					"Playability": "6 - Very High",
+					"Consistency": "5 - High",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"DL": {
+					"Playability": "4 - Average",
+					"Consistency": "4 - Average",
+					"Interest": "3 - Low",
+					"Usability": "3 - Low"
+				},
+				"textComment": ""
+			},
+			"sample4": {
+				"Reference": {
+					"Playability": "6 - Very High",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "5 - High"
+				},
+				"RB": {
+					"Playability": "6 - Very High",
+					"Consistency": "6 - Very High",
+					"Interest": "6 - Very High",
+					"Usability": "6 - Very High"
+				},
+				"DL": {
+					"Playability": "5 - High",
+					"Consistency": "5 - High",
+					"Interest": "4 - Average",
+					"Usability": "5 - High"
+				},
+				"textComment": ""
+			},
+			"sample5": {
+				"Reference": {
+					"Playability": "5 - High",
+					"Consistency": "6 - Very High",
+					"Interest": "6 - Very High",
+					"Usability": "5 - High"
+				},
+				"RB": {
+					"Playability": "5 - High",
+					"Consistency": "6 - Very High",
+					"Interest": "6 - Very High",
+					"Usability": "5 - High"
+				},
+				"DL": {
+					"Playability": "5 - High",
+					"Consistency": "6 - Very High",
+					"Interest": "6 - Very High",
+					"Usability": "5 - High"
+				},
+				"textComment": ""
+			}
+		}
+	},
+	"195": {
+		"age": "44",
+		"country": "France",
+		"gender": "MALE",
+		"mainGuitar": "Electric Guitar",
+		"readRhythm": "Somewhat easily",
+		"readStandardNotation": "Not easily",
+		"readChords": "Easily",
+		"guitarLevel": 4,
+		"mainStyle": "Rock",
+		"playsElectricGuitar": "Yes",
+		"playsClassicalGuitar": "Yes",
+		"playsFolkGuitar": "Yes",
+		"yearsDailyPractice": "10 or more",
+		"dailyHoursPractice": "3-4",
+		"yearsMusicTheory": "3",
+		"yearsInstrumentTraining": "2",
+		"numberInstrumentsPlayed": "6 or more",
+		"sampleRatings": {
+			"sample1": {
+				"Reference": {
+					"Playability": "5 - High",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"RB": {
+					"Playability": "5 - High",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"DL": {
+					"Playability": "4 - Average",
+					"Consistency": "5 - High",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"textComment": ""
+			},
+			"sample2": {
+				"Reference": {
+					"Playability": "4 - Average",
+					"Consistency": "4 - Average",
+					"Interest": "5 - High",
+					"Usability": "4 - Average"
+				},
+				"RB": {
+					"Playability": "5 - High",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"DL": {
+					"Playability": "4 - Average",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"textComment": ""
+			},
+			"sample3": {
+				"Reference": {
+					"Playability": "6 - Very High",
+					"Consistency": "5 - High",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"RB": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "5 - High",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"DL": {
+					"Playability": "5 - High",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"textComment": ""
+			},
+			"sample4": {
+				"Reference": {
+					"Playability": "6 - Very High",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"RB": {
+					"Playability": "6 - Very High",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"DL": {
+					"Playability": "4 - Average",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"textComment": ""
+			},
+			"sample5": {
+				"Reference": {
+					"Playability": "5 - High",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"RB": {
+					"Playability": "6 - Very High",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"DL": {
+					"Playability": "6 - Very High",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"textComment": ""
+			}
+		}
+	},
+	"198": {
+		"age": "28",
+		"country": "France",
+		"gender": "MALE",
+		"mainGuitar": "Electric Guitar",
+		"readRhythm": "Somewhat easily",
+		"readStandardNotation": "Somewhat easily",
+		"readChords": "Easily",
+		"guitarLevel": 3,
+		"mainStyle": "Rock",
+		"playsElectricGuitar": "Yes",
+		"playsClassicalGuitar": "Yes",
+		"playsFolkGuitar": "Yes",
+		"yearsDailyPractice": "4-5",
+		"dailyHoursPractice": "2",
+		"yearsMusicTheory": "1",
+		"yearsInstrumentTraining": "2",
+		"numberInstrumentsPlayed": "3",
+		"sampleRatings": {
+			"sample1": {
+				"Reference": {
+					"Playability": "6 - Very High",
+					"Consistency": "6 - Very High",
+					"Interest": "6 - Very High",
+					"Usability": "5 - High"
+				},
+				"RB": {
+					"Playability": "6 - Very High",
+					"Consistency": "6 - Very High",
+					"Interest": "6 - Very High",
+					"Usability": "6 - Very High"
+				},
+				"DL": {
+					"Playability": "5 - High",
+					"Consistency": "5 - High",
+					"Interest": "6 - Very High",
+					"Usability": "4 - Average"
+				},
+				"textComment": ""
+			},
+			"sample2": {
+				"Reference": {
+					"Playability": "3 - Low",
+					"Consistency": "7 - Extremely High",
+					"Interest": "7 - Extremely High",
+					"Usability": "7 - Extremely High"
+				},
+				"RB": {
+					"Playability": "4 - Average",
+					"Consistency": "7 - Extremely High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"DL": {
+					"Playability": "4 - Average",
+					"Consistency": "6 - Very High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"textComment": ""
+			},
+			"sample3": {
+				"Reference": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "4 - Average",
+					"Interest": "5 - High",
+					"Usability": "4 - Average"
+				},
+				"RB": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "3 - Low",
+					"Interest": "3 - Low",
+					"Usability": "3 - Low"
+				},
+				"DL": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "4 - Average",
+					"Interest": "5 - High",
+					"Usability": "7 - Extremely High"
+				},
+				"textComment": ""
+			},
+			"sample4": {
+				"Reference": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "7 - Extremely High",
+					"Usability": "7 - Extremely High"
+				},
+				"RB": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "7 - Extremely High",
+					"Usability": "7 - Extremely High"
+				},
+				"DL": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "7 - Extremely High",
+					"Usability": "6 - Very High"
+				},
+				"textComment": "la premiere mesure peut servir d'introudcion mais n'a pas grand chose a voir avec la suite, la tablature 3-3 est dissonante, difficile a uiliser tel quel"
+			},
+			"sample5": {
+				"Reference": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "4 - Average",
+					"Interest": "5 - High",
+					"Usability": "4 - Average"
+				},
+				"RB": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "5 - High",
+					"Usability": "7 - Extremely High"
+				},
+				"DL": {
+					"Playability": "6 - Very High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "5 - High",
+					"Usability": "6 - Very High"
+				},
+				"textComment": "l'interet de \"muter\" des cordes, la fin de la progression d'accords"
+			}
+		}
+	},
+	"199": {
+		"age": "50",
+		"country": "Russian Federation",
+		"gender": "MALE",
+		"mainGuitar": "Electric Guitar",
+		"readRhythm": "Somewhat easily",
+		"readStandardNotation": "Not easily",
+		"readChords": "Easily",
+		"guitarLevel": 3,
+		"mainStyle": "Jazz",
+		"playsElectricGuitar": "Yes",
+		"playsClassicalGuitar": "No",
+		"playsFolkGuitar": "Yes",
+		"yearsDailyPractice": "4-5",
+		"dailyHoursPractice": "3-4",
+		"yearsMusicTheory": "3",
+		"yearsInstrumentTraining": "3-5",
+		"numberInstrumentsPlayed": "1",
+		"sampleRatings": {
+			"sample1": {
+				"Reference": {
+					"Playability": "6 - Very High",
+					"Consistency": "5 - High",
+					"Interest": "4 - Average",
+					"Usability": "3 - Low"
+				},
+				"RB": {
+					"Playability": "5 - High",
+					"Consistency": "5 - High",
+					"Interest": "4 - Average",
+					"Usability": "3 - Low"
+				},
+				"DL": {
+					"Playability": "3 - Low",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "2 - Very Low"
+				},
+				"textComment": ""
+			},
+			"sample2": {
+				"Reference": {
+					"Playability": "3 - Low",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "3 - Low"
+				},
+				"RB": {
+					"Playability": "3 - Low",
+					"Consistency": "6 - Very High",
+					"Interest": "3 - Low",
+					"Usability": "3 - Low"
+				},
+				"DL": {
+					"Playability": "3 - Low",
+					"Consistency": "3 - Low",
+					"Interest": "3 - Low",
+					"Usability": "3 - Low"
+				},
+				"textComment": ""
+			},
+			"sample3": {
+				"Reference": {
+					"Playability": "5 - High",
+					"Consistency": "6 - Very High",
+					"Interest": "2 - Very Low",
+					"Usability": "2 - Very Low"
+				},
+				"RB": {
+					"Playability": "4 - Average",
+					"Consistency": "2 - Very Low",
+					"Interest": "2 - Very Low",
+					"Usability": "2 - Very Low"
+				},
+				"DL": {
+					"Playability": "3 - Low",
+					"Consistency": "2 - Very Low",
+					"Interest": "2 - Very Low",
+					"Usability": "2 - Very Low"
+				},
+				"textComment": "they all are identical! I've tried not to compare, but it's hard ;)"
+			},
+			"sample4": {
+				"Reference": {
+					"Playability": "4 - Average",
+					"Consistency": "6 - Very High",
+					"Interest": "5 - High",
+					"Usability": "2 - Very Low"
+				},
+				"RB": {
+					"Playability": "4 - Average",
+					"Consistency": "6 - Very High",
+					"Interest": "4 - Average",
+					"Usability": "3 - Low"
+				},
+				"DL": {
+					"Playability": "4 - Average",
+					"Consistency": "6 - Very High",
+					"Interest": "4 - Average",
+					"Usability": "3 - Low"
+				},
+				"textComment": ""
+			},
+			"sample5": {
+				"Reference": {
+					"Playability": "3 - Low",
+					"Consistency": "5 - High",
+					"Interest": "4 - Average",
+					"Usability": "3 - Low"
+				},
+				"RB": {
+					"Playability": "4 - Average",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "3 - Low"
+				},
+				"DL": {
+					"Playability": "3 - Low",
+					"Consistency": "5 - High",
+					"Interest": "4 - Average",
+					"Usability": "2 - Very Low"
+				},
+				"textComment": ""
+			}
+		}
+	},
+	"200": {
+		"age": "63",
+		"country": "France",
+		"gender": "",
+		"mainGuitar": "Electric Guitar",
+		"readRhythm": "Somewhat easily",
+		"readStandardNotation": "Not easily",
+		"readChords": "Easily",
+		"guitarLevel": 4,
+		"mainStyle": "Other",
+		"playsElectricGuitar": "Yes",
+		"playsClassicalGuitar": "No",
+		"playsFolkGuitar": "Yes",
+		"yearsDailyPractice": "4-5",
+		"dailyHoursPractice": "2",
+		"yearsMusicTheory": "0",
+		"yearsInstrumentTraining": "1",
+		"numberInstrumentsPlayed": "3",
+		"sampleRatings": {
+			"sample1": {
+				"Reference": {
+					"Playability": "4 - Average",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"RB": {
+					"Playability": "5 - High",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"DL": {
+					"Playability": "5 - High",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"textComment": ""
+			},
+			"sample2": {
+				"Reference": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"RB": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"DL": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"textComment": "Ce que j'ai trouvé intéressant ici, ce sont les accords suspendus et la rythmique correspondante"
+			},
+			"sample3": {
+				"Reference": {
+					"Playability": "5 - High",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"RB": {
+					"Playability": "5 - High",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"DL": {
+					"Playability": "4 - Average",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"textComment": "Il s'agit de progressions d'accords très classiques en jazz, très cohérentes. L'intérêt est certain. Les positions d'accord et jouer une septième sur un accord mineur sont des choix propres. Je ne m'inspire absolument pas de la tablature pour me guider."
+			},
+			"sample4": {
+				"Reference": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "6 - Very High",
+					"Usability": "5 - High"
+				},
+				"RB": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "6 - Very High",
+					"Usability": "5 - High"
+				},
+				"DL": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "6 - Very High",
+					"Usability": "5 - High"
+				},
+				"textComment": "Le G add F# m'a paru compliqué à jouer."
+			},
+			"sample5": {
+				"Reference": {
+					"Playability": "6 - Very High",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "4 - Average"
+				},
+				"RB": {
+					"Playability": "6 - Very High",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "4 - Average"
+				},
+				"DL": {
+					"Playability": "6 - Very High",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "4 - Average"
+				},
+				"textComment": "Les tablatures (identiques, c'est l'armure à la clé qui change) sont hyper simples et tres faciles à jouer, sauf pour le D sur 6 cordes qui me semble erroné. La progression d'accord est cohérente. L'utilité est discutable pour moi, en général, c'est moi qui choisis les positions d'accord, les voicings et les accents rythmiques."
+			}
+		}
+	},
+	"206": {
+		"age": "79",
+		"country": "France",
+		"gender": "MALE",
+		"mainGuitar": "Electric Guitar",
+		"readRhythm": "Not at all",
+		"readStandardNotation": "Not easily",
+		"readChords": "Easily",
+		"guitarLevel": 3,
+		"mainStyle": "Other",
+		"playsElectricGuitar": "Yes",
+		"playsClassicalGuitar": "No",
+		"playsFolkGuitar": "No",
+		"yearsDailyPractice": "6-9",
+		"dailyHoursPractice": "1",
+		"yearsMusicTheory": "2",
+		"yearsInstrumentTraining": "2",
+		"numberInstrumentsPlayed": "1",
+		"sampleRatings": {
+			"sample1": {
+				"Reference": {
+					"Playability": "1 - Extremely Low",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "1 - Extremely Low"
+				},
+				"RB": {
+					"Playability": "1 - Extremely Low",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "1 - Extremely Low"
+				},
+				"DL": {
+					"Playability": "1 - Extremely Low",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "1 - Extremely Low"
+				},
+				"textComment": "Accord trop difficile (Si mineur). Mais intéressant à travailler."
+			},
+			"sample2": {
+				"Reference": {
+					"Playability": "1 - Extremely Low",
+					"Consistency": "4 - Average",
+					"Interest": "1 - Extremely Low",
+					"Usability": "1 - Extremely Low"
+				},
+				"RB": {
+					"Playability": "1 - Extremely Low",
+					"Consistency": "4 - Average",
+					"Interest": "1 - Extremely Low",
+					"Usability": "1 - Extremely Low"
+				},
+				"DL": {
+					"Playability": "1 - Extremely Low",
+					"Consistency": "4 - Average",
+					"Interest": "1 - Extremely Low",
+					"Usability": "1 - Extremely Low"
+				},
+				"textComment": "Accords trop difficiles pour moi."
+			},
+			"sample3": {
+				"Reference": {
+					"Playability": "4 - Average",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "4 - Average"
+				},
+				"RB": {
+					"Playability": "1 - Extremely Low",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "1 - Extremely Low"
+				},
+				"DL": {
+					"Playability": "2 - Very Low",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "4 - Average"
+				},
+				"textComment": ""
+			},
+			"sample4": {
+				"Reference": {
+					"Playability": "5 - High",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "3 - Low"
+				},
+				"RB": {
+					"Playability": "5 - High",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "3 - Low"
+				},
+				"DL": {
+					"Playability": "5 - High",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "3 - Low"
+				},
+				"textComment": "Le morceau avec les arpèges est trop difficile, mais les deux autres propositions peuvent être adaptées au niveau du Ré sur basse Fa# pour coller à mon niveau."
+			},
+			"sample5": {
+				"Reference": {
+					"Playability": "6 - Very High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "7 - Extremely High",
+					"Usability": "7 - Extremely High"
+				},
+				"RB": {
+					"Playability": "6 - Very High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "7 - Extremely High",
+					"Usability": "7 - Extremely High"
+				},
+				"DL": {
+					"Playability": "6 - Very High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "7 - Extremely High",
+					"Usability": "7 - Extremely High"
+				},
+				"textComment": ""
+			}
+		}
+	},
+	"208": {
+		"age": "64",
+		"country": "France",
+		"gender": "MALE",
+		"mainGuitar": "Electric Guitar",
+		"readRhythm": "Somewhat easily",
+		"readStandardNotation": "Somewhat easily",
+		"readChords": "Easily",
+		"guitarLevel": 3,
+		"mainStyle": "Folk, Country",
+		"playsElectricGuitar": "Yes",
+		"playsClassicalGuitar": "Yes",
+		"playsFolkGuitar": "Yes",
+		"yearsDailyPractice": "3",
+		"dailyHoursPractice": "0.5",
+		"yearsMusicTheory": "4-6",
+		"yearsInstrumentTraining": "6-9",
+		"numberInstrumentsPlayed": "3",
+		"sampleRatings": {
+			"sample1": {
+				"Reference": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "6 - Very High",
+					"Usability": "6 - Very High"
+				},
+				"RB": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "6 - Very High",
+					"Usability": "6 - Very High"
+				},
+				"DL": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "6 - Very High",
+					"Usability": "6 - Very High"
+				},
+				"textComment": ""
+			},
+			"sample2": {
+				"Reference": {
+					"Playability": "6 - Very High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"RB": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"DL": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"textComment": "Jouable pour moi a la basse en improvisant"
+			},
+			"sample3": {
+				"Reference": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"RB": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"DL": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"textComment": ""
+			},
+			"sample4": {
+				"Reference": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "6 - Very High",
+					"Usability": "6 - Very High"
+				},
+				"RB": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "6 - Very High",
+					"Usability": "6 - Very High"
+				},
+				"DL": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "6 - Very High",
+					"Usability": "6 - Very High"
+				},
+				"textComment": "En tant que bassiste je pourrais accompagner ce morceau."
+			},
+			"sample5": {
+				"Reference": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "4 - Average",
+					"Interest": "2 - Very Low",
+					"Usability": "2 - Very Low"
+				},
+				"RB": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "6 - Very High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"DL": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "4 - Average",
+					"Interest": "2 - Very Low",
+					"Usability": "2 - Very Low"
+				},
+				"textComment": ""
+			}
+		}
+	},
+	"213": {
+		"age": "38",
+		"country": "France",
+		"gender": "MALE",
+		"mainGuitar": "Classical Guitar (Nylon strings)",
+		"readRhythm": "Easily",
+		"readStandardNotation": "Easily",
+		"readChords": "Easily",
+		"guitarLevel": 3,
+		"mainStyle": "Jazz",
+		"playsElectricGuitar": "No",
+		"playsClassicalGuitar": "Yes",
+		"playsFolkGuitar": "No",
+		"yearsDailyPractice": "10 or more",
+		"dailyHoursPractice": "1",
+		"yearsMusicTheory": "7 or more",
+		"yearsInstrumentTraining": "6-9",
+		"numberInstrumentsPlayed": "4",
+		"sampleRatings": {
+			"sample1": {
+				"Reference": {
+					"Playability": "3 - Low",
+					"Consistency": "5 - High",
+					"Interest": "7 - Extremely High",
+					"Usability": "4 - Average"
+				},
+				"RB": {
+					"Playability": "3 - Low",
+					"Consistency": "5 - High",
+					"Interest": "3 - Low",
+					"Usability": "2 - Very Low"
+				},
+				"DL": {
+					"Playability": "2 - Very Low",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "2 - Very Low"
+				},
+				"textComment": ""
+			},
+			"sample2": {
+				"Reference": {
+					"Playability": "5 - High",
+					"Consistency": "6 - Very High",
+					"Interest": "6 - Very High",
+					"Usability": "6 - Very High"
+				},
+				"RB": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "7 - Extremely High",
+					"Interest": "6 - Very High",
+					"Usability": "6 - Very High"
+				},
+				"DL": {
+					"Playability": "6 - Very High",
+					"Consistency": "4 - Average",
+					"Interest": "3 - Low",
+					"Usability": "3 - Low"
+				},
+				"textComment": ""
+			},
+			"sample3": {
+				"Reference": {
+					"Playability": "6 - Very High",
+					"Consistency": "5 - High",
+					"Interest": "3 - Low",
+					"Usability": "3 - Low"
+				},
+				"RB": {
+					"Playability": "7 - Extremely High",
+					"Consistency": "4 - Average",
+					"Interest": "2 - Very Low",
+					"Usability": "2 - Very Low"
+				},
+				"DL": {
+					"Playability": "3 - Low",
+					"Consistency": "3 - Low",
+					"Interest": "1 - Extremely Low",
+					"Usability": "1 - Extremely Low"
+				},
+				"textComment": ""
+			},
+			"sample4": {
+				"Reference": {
+					"Playability": "4 - Average",
+					"Consistency": "4 - Average",
+					"Interest": "2 - Very Low",
+					"Usability": "1 - Extremely Low"
+				},
+				"RB": {
+					"Playability": "4 - Average",
+					"Consistency": "4 - Average",
+					"Interest": "2 - Very Low",
+					"Usability": "2 - Very Low"
+				},
+				"DL": {
+					"Playability": "4 - Average",
+					"Consistency": "4 - Average",
+					"Interest": "2 - Very Low",
+					"Usability": "2 - Very Low"
+				},
+				"textComment": ""
+			},
+			"sample5": {
+				"Reference": {
+					"Playability": "5 - High",
+					"Consistency": "4 - Average",
+					"Interest": "2 - Very Low",
+					"Usability": "2 - Very Low"
+				},
+				"RB": {
+					"Playability": "5 - High",
+					"Consistency": "4 - Average",
+					"Interest": "2 - Very Low",
+					"Usability": "2 - Very Low"
+				},
+				"DL": {
+					"Playability": "5 - High",
+					"Consistency": "4 - Average",
+					"Interest": "2 - Very Low",
+					"Usability": "1 - Extremely Low"
+				},
+				"textComment": ""
+			}
+		}
+	},
+	"214": {
+		"age": "31",
+		"country": "France",
+		"gender": "MALE",
+		"mainGuitar": "Electric Guitar",
+		"readRhythm": "Somewhat easily",
+		"readStandardNotation": "Somewhat easily",
+		"readChords": "Easily",
+		"guitarLevel": 3,
+		"mainStyle": "Blues, Soul",
+		"playsElectricGuitar": "Yes",
+		"playsClassicalGuitar": "No",
+		"playsFolkGuitar": "Yes",
+		"yearsDailyPractice": "10 or more",
+		"dailyHoursPractice": "1.5",
+		"yearsMusicTheory": "4-6",
+		"yearsInstrumentTraining": "6-9",
+		"numberInstrumentsPlayed": "2",
+		"sampleRatings": {
+			"sample1": {
+				"Reference": {
+					"Playability": "4 - Average",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"RB": {
+					"Playability": "4 - Average",
+					"Consistency": "4 - Average",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"DL": {
+					"Playability": "4 - Average",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"textComment": ""
+			},
+			"sample2": {
+				"Reference": {
+					"Playability": "4 - Average",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"RB": {
+					"Playability": "4 - Average",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"DL": {
+					"Playability": "4 - Average",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "5 - High"
+				},
+				"textComment": ""
+			},
+			"sample3": {
+				"Reference": {
+					"Playability": "4 - Average",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"RB": {
+					"Playability": "4 - Average",
+					"Consistency": "4 - Average",
+					"Interest": "3 - Low",
+					"Usability": "3 - Low"
+				},
+				"DL": {
+					"Playability": "4 - Average",
+					"Consistency": "5 - High",
+					"Interest": "6 - Very High",
+					"Usability": "5 - High"
+				},
+				"textComment": ""
+			},
+			"sample4": {
+				"Reference": {
+					"Playability": "6 - Very High",
+					"Consistency": "5 - High",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"RB": {
+					"Playability": "5 - High",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "5 - High"
+				},
+				"DL": {
+					"Playability": "6 - Very High",
+					"Consistency": "5 - High",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"textComment": ""
+			},
+			"sample5": {
+				"Reference": {
+					"Playability": "4 - Average",
+					"Consistency": "4 - Average",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"RB": {
+					"Playability": "5 - High",
+					"Consistency": "5 - High",
+					"Interest": "5 - High",
+					"Usability": "4 - Average"
+				},
+				"DL": {
+					"Playability": "4 - Average",
+					"Consistency": "5 - High",
+					"Interest": "4 - Average",
+					"Usability": "4 - Average"
+				},
+				"textComment": ""
+			}
+		}
+	}
+}
