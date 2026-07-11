@@ -24,6 +24,8 @@ Six public checkpoint state dictionaries are included in `checkpoints/public/`. 
 
 The vocabulary is stored in `token2number.json`. Dataset splits should provide the JSON structures expected by `PreTrainDataset`, `FineTuneDataset`, and `TestingDataset`.
 
+The tablatures and video excerpts shown to the participants of the user study, as well as their answers, are available in the `user_study/` folder.
+
 ## Training
 
 Pretrain a model from split files, then finetune it from the resulting checkpoint:
